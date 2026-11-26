@@ -1,6 +1,6 @@
 # Library Management
 
-Advanced OOP project using Java 17, Maven, and JUnit 5. Day 3 adds patron policies.
+Advanced OOP project using Java 17, Maven, and JUnit 5. Day 4 adds library registration.
 
 ## Requirements
 
@@ -15,7 +15,7 @@ mvn clean test
 
 ## Structure
 
-- `src/main/java/`: item, loan, patron, policy, and exception models.
+- `src/main/java/`: library registration, item, loan, patron, policy, and exception models.
 - `src/main/resources/`: production resources (empty placeholder).
 - `src/test/java/`: focused JUnit 5 domain tests.
 - `src/test/resources/`: test resources (empty placeholder).
@@ -60,5 +60,21 @@ a capacity check: zero through maximum minus one permits another loan; at or
 above the maximum it returns false. Negative counts raise
 `InvalidInputException`. It does not create or track loans.
 
-Library operations, borrowing and return operations, fine calculations, and
-payments are outside Day 3's scope.
+## Library registration
+
+`Library.addItem(item)` and `Library.registerPatron(patron)` register objects by
+their existing IDs. Item IDs are unique across all item types; patron IDs are
+unique among patrons. Items and patrons have separate ID namespaces. IDs are
+case-sensitive and preserved as supplied, consistent with the domain models.
+
+Null registrations and null or blank lookup IDs raise `InvalidInputException`.
+Duplicate registrations raise `DuplicateIdException`, including re-registering
+the same object. `getItemById(id)` and `getPatronById(id)` return the registered
+object or throw `RecordNotFoundException` for a missing ID. All these exceptions
+extend `LibraryException`.
+
+Failed operations preserve existing records. Internal maps are private and never
+exposed; only individual records can be retrieved.
+
+Borrowing and return operations, fine calculations, and payments are outside
+Day 4's scope.
