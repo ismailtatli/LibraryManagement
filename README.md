@@ -1,6 +1,6 @@
 # Library Management
 
-Advanced OOP project using Java 17, Maven, and JUnit 5. Day 2 adds domain models.
+Advanced OOP project using Java 17, Maven, and JUnit 5. Day 3 adds patron policies.
 
 ## Requirements
 
@@ -10,12 +10,12 @@ Advanced OOP project using Java 17, Maven, and JUnit 5. Day 2 adds domain models
 ## Run tests
 
 ```sh
-mvn test
+mvn clean test
 ```
 
 ## Structure
 
-- `src/main/java/`: library item, loan, and exception models.
+- `src/main/java/`: item, loan, patron, policy, and exception models.
 - `src/main/resources/`: production resources (empty placeholder).
 - `src/test/java/`: focused JUnit 5 domain tests.
 - `src/test/resources/`: test resources (empty placeholder).
@@ -40,5 +40,25 @@ Loan periods are project-defined values, not universal library policies:
 Models never read the system clock. A new loan is outstanding with a null
 return date; return behavior is reserved for a later stage.
 
-Library and Patron classes, borrowing and return operations, fines, and payments
-are outside Day 2's scope.
+## Patron policies
+
+`Patron` has an immutable ID and name, both non-null and non-blank. Its private,
+final `PatronPolicy` strategy supplies rules through `StudentPolicy` or
+`FacultyPolicy`; callers access these rules through the patron. Patron IDs are
+preserved as supplied and can be passed directly to `Loan` as its `patronId`.
+A null policy raises `InvalidInputException`.
+
+These are project-defined rules:
+
+| Policy | Maximum active loans | Daily fine rate (TRY) |
+| --- | --- | --- |
+| Student | 3 | 2.00 |
+| Faculty | 5 | 1.00 |
+
+Rates use `BigDecimal` constructed from decimal strings. `canBorrow(count)` is
+a capacity check: zero through maximum minus one permits another loan; at or
+above the maximum it returns false. Negative counts raise
+`InvalidInputException`. It does not create or track loans.
+
+Library operations, borrowing and return operations, fine calculations, and
+payments are outside Day 3's scope.
