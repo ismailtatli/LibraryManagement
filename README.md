@@ -1,6 +1,6 @@
 # Library Management
 
-Advanced OOP project using Java 17, Maven, and JUnit 5. Day 4 adds library registration.
+Advanced OOP project using Java 17, Maven, and JUnit 5. Day 5 adds borrowing.
 
 ## Requirements
 
@@ -76,5 +76,25 @@ extend `LibraryException`.
 Failed operations preserve existing records. Internal maps are private and never
 exposed; only individual records can be retrieved.
 
-Borrowing and return operations, fine calculations, and payments are outside
-Day 4's scope.
+## Borrowing
+
+`Library.borrowItem(itemId, patronId, borrowDate)` requires registered IDs and
+an explicit `LocalDate`. It returns and records a `Loan` after validating the
+inputs, item availability, and the patron's policy. Each physical item ID can
+have only one active loan, regardless of who requests it. Student and faculty
+limits remain the project-defined 3 and 5 active loans respectively.
+
+An already borrowed item raises `ItemUnavailableException`; a patron at the
+limit raises `LoanLimitExceededException`. Unknown IDs raise
+`RecordNotFoundException`; invalid IDs, null dates, non-positive loan periods,
+and dates whose due date would overflow raise `InvalidInputException`.
+Due dates use the registered item's period. Past and future borrow dates are
+accepted: no system-clock comparison is made.
+
+Failed requests leave registrations and loan history unchanged.
+`getLoanHistory()` returns an unmodifiable snapshot of all recorded loans in
+borrowing order. Creating a standalone `Loan` does not register it with a
+library. Loans expose no public mutation methods. Availability and active-loan
+counts are derived centrally from history; overdue loans remain active.
+
+Return operations, fine calculations, and payments are outside Day 5's scope.
