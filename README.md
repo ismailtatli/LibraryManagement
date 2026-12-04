@@ -1,6 +1,6 @@
 # Library Management
 
-Advanced OOP project using Java 17, Maven, and JUnit 5. Day 6 adds safe returns.
+Advanced OOP project using Java 17, Maven, and JUnit 5. Day 7 adds fines and payments.
 
 ## Requirements
 
@@ -117,4 +117,33 @@ their original state. Read the returned snapshot or a fresh history snapshot
 for current state. There are no loan-state setters; even a separately completed
 copy cannot change a library's records.
 
-Fine calculations and payments are outside Day 6's scope.
+## Fines and payments
+
+All amounts are `BigDecimal` in TRY with two decimal places. The project-defined
+daily rates are TRY 2.00 for students and TRY 1.00 for faculty. A fine is
+`max(0, days between due date and end date) × daily rate`: the due date itself
+has no fine. Active loans use the explicit assessment date; returned loans
+freeze their total at the return date, regardless of subsequent query dates.
+Dates must be non-null and on or after borrowing; no system clock is read.
+
+- `calculateFine(loanId, asOfDate)` returns the total fine without changing state.
+- `assessFine(loanId, asOfDate)` records the cumulative total and returns the
+  outstanding amount after previous payments. Repeated assessment never adds
+  the same charge again; advancing the date adds only newly accrued days.
+- `getOutstandingFine(loanId)` reads the recorded outstanding amount, initially
+  TRY 0.00. Active loans accrue only when explicitly assessed.
+- `payFine(loanId, amount)` pays part or all of an assessed balance and returns
+  the remainder. Payments are not automatically assessed against a system date.
+
+Successful returns assess the final fine before completing the loan. Assessment
+dates and return dates cannot precede the last assessed date, and assessed totals
+cannot decrease (`InvalidFineStateException`). Calculate-only historical queries
+do not change recorded balances. Payments require a positive amount in whole
+kurus (`InvalidPaymentException`), an assessed positive balance
+(`InvalidFineStateException`), and cannot exceed it (`OverpaymentException`).
+Trailing decimal zeros are accepted without rounding. Invalid fine-operation IDs
+raise `InvalidInputException`; unknown loans raise `LoanNotFoundException`.
+These custom exceptions extend `LibraryException`.
+
+Accounts and payment totals remain private. Failed assessments, payments, and
+returns preserve balances, loan history, availability, and borrowing capacity.
