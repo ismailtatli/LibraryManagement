@@ -1,6 +1,6 @@
 # Library Management
 
-Advanced OOP project using Java 17, Maven, and JUnit 5. Day 5 adds borrowing.
+Advanced OOP project using Java 17, Maven, and JUnit 5. Day 6 adds safe returns.
 
 ## Requirements
 
@@ -38,7 +38,7 @@ Loan periods are project-defined values, not universal library policies:
 `Loan` references an item and patron ID. Its due date is the supplied
 `LocalDate` borrow date plus the item's loan period in calendar days.
 Models never read the system clock. A new loan is outstanding with a null
-return date; return behavior is reserved for a later stage.
+return date.
 
 ## Patron policies
 
@@ -97,4 +97,24 @@ borrowing order. Creating a standalone `Loan` does not register it with a
 library. Loans expose no public mutation methods. Availability and active-loan
 counts are derived centrally from history; overdue loans remain active.
 
-Return operations, fine calculations, and payments are outside Day 5's scope.
+## Returns
+
+Each loan has an immutable UUID string ID, available through `getId()`.
+`Library.returnItem(loanId, returnDate)` returns a completed loan snapshot and
+replaces that loan's history entry in place, preserving its ID, item, patron,
+borrow date, due date, and position. The item becomes available and the patron
+regains one active borrowing slot. Use the loan ID rather than the item ID so
+that an old return request cannot complete a later borrowing of the same item.
+
+Null or blank loan IDs, null return dates, and return dates before borrowing
+raise `InvalidReturnException`. Unknown or foreign-library loan IDs raise
+`LoanNotFoundException`; repeated returns raise `AlreadyReturnedException`.
+All extend `LibraryException`. Same-day and overdue returns are accepted with
+no system-clock comparison. Failed returns leave all records unchanged.
+
+Loans are immutable snapshots: earlier references and history snapshots retain
+their original state. Read the returned snapshot or a fresh history snapshot
+for current state. There are no loan-state setters; even a separately completed
+copy cannot change a library's records.
+
+Fine calculations and payments are outside Day 6's scope.

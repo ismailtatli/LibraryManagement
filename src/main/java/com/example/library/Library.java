@@ -73,6 +73,22 @@ public final class Library {
         return loan;
     }
 
+    /** Completes the identified loan and returns its immutable completed snapshot. */
+    public Loan returnItem(String loanId, LocalDate returnDate) {
+        if (loanId == null || loanId.isBlank()) {
+            throw new InvalidReturnException("Loan ID must not be null or blank.");
+        }
+        for (int index = 0; index < loanHistory.size(); index++) {
+            Loan loan = loanHistory.get(index);
+            if (loan.getId().equals(loanId)) {
+                Loan completed = loan.returnedOn(returnDate);
+                loanHistory.set(index, completed);
+                return completed;
+            }
+        }
+        throw new LoanNotFoundException("Loan not found: " + loanId);
+    }
+
     /** Returns an unmodifiable snapshot; creating a standalone Loan does not register it. */
     public List<Loan> getLoanHistory() {
         return List.copyOf(loanHistory);
