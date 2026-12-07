@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="680" viewBox="0 0 1400 680">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="500" y="10" width="400" height="55" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="500" y="10" width="400" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="500,64 900,64" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="585.8" y="41.6" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#243746">RuntimeException</text>
+<rect x="500" y="105" width="400" height="55" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="500" y="105" width="400" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="500,159 900,159" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="593.8" y="136.6" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#243746">LibraryException</text>
+<polyline points="700,105 700,65" fill="none" stroke="#17324D" stroke-width="2"/>
+<polygon points="700,65 687,89 713,89" fill="white" stroke="#17324D" stroke-width="2"/>
+<polyline points="700,160 700,205 30,205 30,575" fill="none" stroke="#17324D" stroke-width="2"/>
+<polyline points="700,205 490,205 490,575" fill="none" stroke="#17324D" stroke-width="2"/>
+<polyline points="700,205 950,205 950,475" fill="none" stroke="#17324D" stroke-width="2"/>
+<polygon points="700,160 687,184 713,184" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="60" y="245" width="400" height="60" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="60" y="245" width="400" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="60,299 460,299" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="125.0" y="276.6" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#243746">InvalidInputException</text>
+<polyline points="60,275 30,275" fill="none" stroke="#17324D" stroke-width="2"/>
+<rect x="60" y="345" width="400" height="60" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="60" y="345" width="400" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="60,399 460,399" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="127.8" y="376.6" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#243746">DuplicateIdException</text>
+<polyline points="60,375 30,375" fill="none" stroke="#17324D" stroke-width="2"/>
+<rect x="60" y="445" width="400" height="60" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="60" y="445" width="400" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="60,499 460,499" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="91.0" y="476.6" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#243746">RecordNotFoundException</text>
+<polyline points="60,475 30,475" fill="none" stroke="#17324D" stroke-width="2"/>
+<rect x="60" y="545" width="400" height="60" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="60" y="545" width="400" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="60,599 460,599" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="99.0" y="576.6" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#243746">ItemUnavailableException</text>
+<polyline points="60,575 30,575" fill="none" stroke="#17324D" stroke-width="2"/>
+<rect x="520" y="245" width="400" height="60" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="520" y="245" width="400" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="520,299 920,299" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="534.8" y="276.6" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#243746">LoanLimitExceededException</text>
+<polyline points="520,275 490,275" fill="none" stroke="#17324D" stroke-width="2"/>
+<rect x="520" y="345" width="400" height="60" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="520" y="345" width="400" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="520,399 920,399" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="564.8" y="376.6" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#243746">LoanNotFoundException</text>
+<polyline points="520,375 490,375" fill="none" stroke="#17324D" stroke-width="2"/>
+<rect x="520" y="445" width="400" height="60" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="520" y="445" width="400" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="520,499 920,499" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="574.8" y="476.6" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#243746">InvalidReturnException</text>
+<polyline points="520,475 490,475" fill="none" stroke="#17324D" stroke-width="2"/>
+<rect x="520" y="545" width="400" height="60" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="520" y="545" width="400" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="520,599 920,599" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="552.8" y="576.6" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#243746">AlreadyReturnedException</text>
+<polyline points="520,575 490,575" fill="none" stroke="#17324D" stroke-width="2"/>
+<rect x="980" y="245" width="400" height="60" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="980" y="245" width="400" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="980,299 1380,299" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="1018.2" y="276.6" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#243746">InvalidFineStateException</text>
+<polyline points="980,275 950,275" fill="none" stroke="#17324D" stroke-width="2"/>
+<rect x="980" y="345" width="400" height="60" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="980" y="345" width="400" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="980,399 1380,399" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="1022.5" y="376.6" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#243746">InvalidPaymentException</text>
+<polyline points="980,375 950,375" fill="none" stroke="#17324D" stroke-width="2"/>
+<rect x="980" y="445" width="400" height="60" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="980" y="445" width="400" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="980,499 1380,499" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="1034.8" y="476.6" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#243746">OverpaymentException</text>
+<polyline points="980,475 950,475" fill="none" stroke="#17324D" stroke-width="2"/>
+<text x="134.3" y="659.9" font-family="Arial,sans-serif" font-size="24" font-weight="normal" fill="#526779">Solid hollow triangle: inheritance. All 11 domain subclasses are final and unchecked; constructors omitted.</text>
+</svg>

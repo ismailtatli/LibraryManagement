@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="540" viewBox="0 0 1400 540">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="30" y="10" width="490" height="205" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="30" y="10" width="490" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="30,64 520,64" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="229.2" y="44.1" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#243746">Patron</text>
+<text x="45.0" y="99.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">- id, name: String {final}</text>
+<text x="45.0" y="134.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">- policy: PatronPolicy {final}</text>
+<text x="45.0" y="169.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ canBorrow(count: int): boolean</text>
+<rect x="770" y="10" width="600" height="205" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="770" y="10" width="600" height="83" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="770,93 1370,93" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="1010.2" y="38.9" font-family="Arial,sans-serif" font-size="24" font-weight="normal" fill="#526779">«interface»</text>
+<text x="981.8" y="74.1" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#243746">PatronPolicy</text>
+<text x="785.0" y="128.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ getMaxActiveLoans(): int</text>
+<text x="785.0" y="163.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ getDailyFineRate(): BigDecimal</text>
+<text x="785.0" y="198.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ canBorrow(activeLoanCount: int): boolean</text>
+<polyline points="520,120 770,120" fill="none" stroke="#17324D" stroke-width="2"/>
+<polyline points="754.6923992600045,127.39441407989091 770,120 754.6923992600045,112.60558592010909" fill="none" stroke="#17324D" stroke-width="2"/>
+<text x="723.0" y="101.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">1</text>
+<text x="565.0" y="163.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#526779">delegates rules</text>
+<rect x="30" y="315" width="600" height="175" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="30" y="315" width="600" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="30,369 630,369" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="234.0" y="349.1" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#243746">StudentPolicy</text>
+<text x="45.0" y="404.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ getMaxActiveLoans(): int</text>
+<text x="45.0" y="439.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ getDailyFineRate(): BigDecimal</text>
+<text x="45.0" y="474.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">{project rules: max 3; daily fine TRY 2.00}</text>
+<polyline points="330,315 330,270 1070,270 1070,215" fill="none" stroke="#17324D" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="770" y="315" width="600" height="175" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="770" y="315" width="600" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="770,369 1370,369" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="977.2" y="349.1" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#243746">FacultyPolicy</text>
+<text x="785.0" y="404.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ getMaxActiveLoans(): int</text>
+<text x="785.0" y="439.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ getDailyFineRate(): BigDecimal</text>
+<text x="785.0" y="474.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">{project rules: max 5; daily fine TRY 1.00}</text>
+<polyline points="1070,315 1070,270 1070,270 1070,215" fill="none" stroke="#17324D" stroke-width="2" stroke-dasharray="9 7"/>
+<polygon points="1070,215 1057,239 1083,239" fill="white" stroke="#17324D" stroke-width="2"/>
+<text x="125.2" y="529.9" font-family="Arial,sans-serif" font-size="24" font-weight="normal" fill="#526779">Dashed hollow triangle: realization. Policy canBorrow has a default implementation; policies may be shared.</text>
+</svg>

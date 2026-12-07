@@ -1,77 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="880" viewBox="0 0 1400 880">
 <rect width="100%" height="100%" fill="white"/>
-<rect x="40" y="40" width="390" height="195" fill="white" stroke="#406078" stroke-width="2"/><rect x="40" y="40" width="390" height="48" fill="#EAF1F6" stroke="#406078"/>
-<text x="52" y="74" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#182B3A">LibraryItem «abstract»</text>
-<text x="52" y="121" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">- id, title: String {final}</text>
-<text x="52" y="149" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">+ getLoanPeriodDays(): int</text>
-<text x="52" y="177" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">(hierarchy in Figure 2)</text>
-<rect x="520" y="40" width="600" height="445" fill="white" stroke="#406078" stroke-width="2"/><rect x="520" y="40" width="600" height="48" fill="#EAF1F6" stroke="#406078"/>
-<text x="532" y="74" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#182B3A">Library «final»</text>
-<text x="532" y="121" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">- items: Map&lt;String, LibraryItem&gt;</text>
-<text x="532" y="149" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">- patrons: Map&lt;String, Patron&gt;</text>
-<text x="532" y="177" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">- loanHistory: List&lt;Loan&gt;</text>
-<text x="532" y="205" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">- fineAccounts: Map&lt;String, FineAccount&gt;</text>
-<text x="532" y="233" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">+ addItem(...), registerPatron(...): void</text>
-<text x="532" y="261" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">+ getItemById(...): LibraryItem</text>
-<text x="532" y="289" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">+ getPatronById(...): Patron</text>
-<text x="532" y="317" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">+ borrowItem(...), returnItem(...): Loan</text>
-<text x="532" y="345" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">+ calculateFine(...), assessFine(...): BigDecimal</text>
-<text x="532" y="373" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">+ getOutstandingFine(...), payFine(...): BigDecimal</text>
-<text x="532" y="401" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">+ getLoanHistory(): List&lt;Loan&gt;</text>
-<rect x="1200" y="40" width="365" height="280" fill="white" stroke="#406078" stroke-width="2"/><rect x="1200" y="40" width="365" height="48" fill="#EAF1F6" stroke="#406078"/>
-<text x="1212" y="74" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#182B3A">Patron «final»</text>
-<text x="1212" y="120" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">- id, name: String {final}</text>
-<text x="1212" y="147" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">- policy: PatronPolicy {final}</text>
-<text x="1212" y="174" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">+ getMaxActiveLoans(): int</text>
-<text x="1212" y="201" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">+ getDailyFineRate(): BigDecimal</text>
-<text x="1212" y="228" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">+ canBorrow(int): boolean</text>
-<rect x="1160" y="430" width="425" height="205" fill="white" stroke="#406078" stroke-width="2"/><rect x="1160" y="430" width="425" height="48" fill="#EAF1F6" stroke="#406078"/>
-<text x="1172" y="464" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#182B3A">«interface» PatronPolicy</text>
-<text x="1172" y="511" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">+ getMaxActiveLoans(): int</text>
-<text x="1172" y="539" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">+ getDailyFineRate(): BigDecimal</text>
-<text x="1172" y="567" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#182B3A">+ canBorrow(int): boolean {default}</text>
-<rect x="40" y="610" width="430" height="300" fill="white" stroke="#406078" stroke-width="2"/><rect x="40" y="610" width="430" height="48" fill="#EAF1F6" stroke="#406078"/>
-<text x="52" y="644" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#182B3A">Loan «final»</text>
-<text x="52" y="690" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">- id, patronId: String {final}</text>
-<text x="52" y="717" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">- item: LibraryItem {final}</text>
-<text x="52" y="744" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">- borrowDate, dueDate: LocalDate</text>
-<text x="52" y="771" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">- returnDate: LocalDate [0..1]</text>
-<text x="52" y="798" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">~ returnedOn(LocalDate): Loan</text>
-<text x="52" y="825" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">+ getters; isReturned(): boolean</text>
-<text x="52" y="852" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">{all fields final; copies on return}</text>
-<rect x="540" y="685" width="430" height="190" fill="white" stroke="#406078" stroke-width="2"/><rect x="540" y="685" width="430" height="48" fill="#EAF1F6" stroke="#406078"/>
-<text x="552" y="719" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#182B3A">Library.FineAccount</text>
-<text x="552" y="765" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">«private record»</text>
-<text x="552" y="792" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">assessedThrough: LocalDate</text>
-<text x="552" y="819" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">assessed, paid: BigDecimal</text>
-<text x="552" y="846" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">~ outstanding(): BigDecimal</text>
-<rect x="990" y="790" width="290" height="130" fill="white" stroke="#406078" stroke-width="2"/><rect x="990" y="790" width="290" height="48" fill="#EAF1F6" stroke="#406078"/>
-<text x="1002" y="824" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#182B3A">StudentPolicy «final»</text>
-<text x="1002" y="870" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">max = 3; daily TRY 2.00</text>
-<text x="1002" y="897" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">(implements policy getters)</text>
-<rect x="1300" y="790" width="290" height="130" fill="white" stroke="#406078" stroke-width="2"/><rect x="1300" y="790" width="290" height="48" fill="#EAF1F6" stroke="#406078"/>
-<text x="1312" y="824" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#182B3A">FacultyPolicy «final»</text>
-<text x="1312" y="870" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">max = 5; daily TRY 1.00</text>
-<text x="1312" y="897" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">(implements policy getters)</text>
-<polyline points="520,135 430,135" fill="none" stroke="#406078" stroke-width="2"/>
-<polyline points="443.1637384283556,127.80861692093696 430,135 443.1637384283556,142.19138307906303" fill="none" stroke="#406078" stroke-width="2"/>
-<text x="438" y="120" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#182B3A">0..*</text>
-<polyline points="1120,170 1200,170" fill="none" stroke="#406078" stroke-width="2"/>
-<polyline points="1186.8362615716444,177.19138307906306 1200,170 1186.8362615716444,162.80861692093694" fill="none" stroke="#406078" stroke-width="2"/>
-<text x="1130" y="156" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#182B3A">0..*</text>
-<polyline points="600,485 600,550 255,550 255,610" fill="none" stroke="#406078" stroke-width="2"/>
-<polyline points="247.80861692093694,596.8362615716444 255,610 262.19138307906303,596.8362615716444" fill="none" stroke="#406078" stroke-width="2"/>
-<text x="270" y="594" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">0..* history</text>
-<polyline points="40,700 15,700 15,205 40,205" fill="none" stroke="#406078" stroke-width="2"/>
-<polyline points="26.836261571644407,212.19138307906306 40,205 26.836261571644407,197.80861692093694" fill="none" stroke="#406078" stroke-width="2"/>
-<text x="20" y="543" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#182B3A">1 item</text>
-<polyline points="1380,320 1380,430" fill="none" stroke="#406078" stroke-width="2"/>
-<polyline points="1372.8086169209369,416.8362615716444 1380,430 1387.1913830790631,416.8362615716444" fill="none" stroke="#406078" stroke-width="2"/>
-<text x="1395" y="380" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">1 policy</text>
-<polyline points="820,485 820,685" fill="none" stroke="#406078" stroke-width="2"/>
-<text x="835" y="609" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">0..* accounts</text>
-<polyline points="1135,790 1135,720 1370,720 1370,635" fill="none" stroke="#406078" stroke-width="2" stroke-dasharray="9 7"/>
-<polyline points="1445,790 1445,720 1370,720" fill="none" stroke="#406078" stroke-width="2" stroke-dasharray="9 7"/>
-<polygon points="1370,635 1358,657 1382,657" fill="white" stroke="#406078" stroke-width="2"/>
-<text x="42" y="946" font-family="Arial,sans-serif" font-size="21" font-weight="normal" fill="#182B3A">Legend: solid open arrow = navigable association; dashed hollow triangle = interface realization.</text>
+<rect x="480" y="30" width="460" height="390" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="480" y="30" width="460" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="480,84 940,84" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="661.0" y="64.1" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#243746">Library</text>
+<text x="495.0" y="119.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">- items: Map&lt;String, LibraryItem&gt;</text>
+<text x="495.0" y="154.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">- patrons: Map&lt;String, Patron&gt;</text>
+<text x="495.0" y="189.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">- loanHistory: List&lt;Loan&gt;</text>
+<text x="495.0" y="224.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">- fineAccounts: Map</text>
+<text x="495.0" y="259.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ borrowItem(String, String,</text>
+<text x="495.0" y="294.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">    LocalDate): Loan</text>
+<text x="495.0" y="329.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ returnItem(String, LocalDate): Loan</text>
+<text x="495.0" y="364.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ getLoanHistory(): List&lt;Loan&gt;</text>
+<rect x="25" y="55" width="390" height="250" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="25" y="55" width="390" height="83" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="25,138 415,138" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="132.8" y="83.9" font-family="Arial,sans-serif" font-size="24" font-weight="normal" fill="#526779">«private record»</text>
+<text x="80.0" y="119.1" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#243746">Library.FineAccount</text>
+<text x="40.0" y="173.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">assessedThrough: LocalDate</text>
+<text x="40.0" y="208.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">assessed: BigDecimal</text>
+<text x="40.0" y="243.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">paid: BigDecimal</text>
+<text x="40.0" y="278.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">~ outstanding(): BigDecimal</text>
+<rect x="1010" y="55" width="365" height="265" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="1010" y="55" width="365" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="1010,109 1375,109" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="1146.8" y="89.1" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#243746">Patron</text>
+<text x="1025.0" y="144.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">- id: String {final}</text>
+<text x="1025.0" y="179.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">- name: String {final}</text>
+<text x="1025.0" y="214.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">- policy: PatronPolicy {final}</text>
+<text x="1025.0" y="249.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ canBorrow(int): boolean</text>
+<rect x="25" y="540" width="390" height="240" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="25" y="540" width="390" height="83" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="25,623 415,623" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="163.8" y="568.9" font-family="Arial,sans-serif" font-size="24" font-weight="normal" fill="#526779">«abstract»</text>
+<text x="141.2" y="604.1" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#243746">LibraryItem</text>
+<text x="40.0" y="658.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">- id: String {final}</text>
+<text x="40.0" y="693.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">- title: String {final}</text>
+<text x="40.0" y="728.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ getLoanPeriodDays(): int</text>
+<rect x="480" y="500" width="460" height="325" fill="white" stroke="#17324D" stroke-width="2"/>
+<rect x="480" y="500" width="460" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
+<polyline points="480,554 940,554" fill="none" stroke="#B39456" stroke-width="2"/>
+<text x="675.8" y="534.1" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#243746">Loan</text>
+<text x="495.0" y="590.4" font-family="Arial,sans-serif" font-size="27" font-weight="normal" fill="#243746">- id, patronId: String</text>
+<text x="495.0" y="626.4" font-family="Arial,sans-serif" font-size="27" font-weight="normal" fill="#243746">- item: LibraryItem</text>
+<text x="495.0" y="662.4" font-family="Arial,sans-serif" font-size="27" font-weight="normal" fill="#243746">- borrowDate: LocalDate</text>
+<text x="495.0" y="698.4" font-family="Arial,sans-serif" font-size="27" font-weight="normal" fill="#243746">- dueDate: LocalDate</text>
+<text x="495.0" y="734.4" font-family="Arial,sans-serif" font-size="27" font-weight="normal" fill="#243746">- returnDate: LocalDate [0..1]</text>
+<text x="495.0" y="770.4" font-family="Arial,sans-serif" font-size="27" font-weight="normal" fill="#243746">+ isReturned(): boolean</text>
+<rect x="1010" y="540" width="365" height="235" fill="#FFFCF6" stroke="#B39456" stroke-width="2"/>
+<text x="1030.0" y="580.2" font-family="Arial,sans-serif" font-size="28" font-weight="bold" fill="#17324D">Identity and history</text>
+<text x="1030.0" y="627.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#243746">Loan fields are all final.</text>
+<text x="1030.0" y="654.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#243746">patronId is a String ID;</text>
+<text x="1030.0" y="681.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#243746">there is no Loan–Patron</text>
+<text x="1030.0" y="708.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#243746">object association.</text>
+<text x="1030.0" y="735.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#243746">At most one active loan</text>
+<text x="1030.0" y="762.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#243746">per physical item ID.</text>
+<polyline points="480,170 415,170" fill="none" stroke="#17324D" stroke-width="2"/>
+<polygon points="480,170 466,160 452,170 466,180" fill="#17324D" stroke="#17324D" stroke-width="2"/>
+<text x="419.0" y="149.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#243746">0..*</text>
+<polyline points="940,170 1010,170" fill="none" stroke="#17324D" stroke-width="2"/>
+<polyline points="994.6923992600045,177.3944140798909 1010,170 994.6923992600045,162.6055859201091" fill="none" stroke="#17324D" stroke-width="2"/>
+<text x="949.0" y="149.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#243746">0..*</text>
+<polyline points="710,420 710,500" fill="none" stroke="#17324D" stroke-width="2"/>
+<polyline points="702.6055859201091,484.6923992600045 710,500 717.3944140798909,484.6923992600045" fill="none" stroke="#17324D" stroke-width="2"/>
+<text x="726.0" y="471.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#243746">0..*</text>
+<polyline points="480,670 415,670" fill="none" stroke="#17324D" stroke-width="2"/>
+<polyline points="430.3076007399955,662.6055859201091 415,670 430.3076007399955,677.3944140798909" fill="none" stroke="#17324D" stroke-width="2"/>
+<text x="439.0" y="651.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#243746">1</text>
+<polyline points="480,360 445,360 445,490 220,490 220,540" fill="none" stroke="#17324D" stroke-width="2"/>
+<polyline points="212.6055859201091,524.6923992600045 220,540 227.3944140798909,524.6923992600045" fill="none" stroke="#17324D" stroke-width="2"/>
+<text x="235.0" y="521.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#243746">0..* items</text>
+<text x="28.0" y="862.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#526779">Selected members only. Destination multiplicities shown; external records may be shared across libraries.</text>
 </svg>

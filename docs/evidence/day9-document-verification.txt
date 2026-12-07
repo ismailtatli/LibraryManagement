@@ -1,13 +1,19 @@
-Day 9 DOCX verification
+Academic report refinement — verification
 Result: PASS
-Verifier: Microsoft Word, exported to temporary PDF and rendered with macOS PDFKit.
-Layout: 7 pages; page 2 landscape, other pages portrait.
-Visual review: all page layouts inspected; final page 1 accounting paragraph fits without clipping.
-Page numbers: extracted PDF text confirms Page 1 of 7 through Page 7 of 7.
-DOCX package: ZIP integrity and all XML/relationship parts parse successfully.
-Figures: 2 embedded PNG UML diagrams, with matching standalone SVG documentation assets.
-Content: all five required sections and every top-level source class are represented.
-Java source/test files: all 31 input hashes match docs/evidence/day9-test-results.txt.
-Project dependencies: unchanged; report generation used preinstalled tooling only.
-Scope gaps: no original assignment rubric or instrumented code-coverage percentage is available.
-DOCX SHA-256: 67ae894bdd167d9315bc823455925623505022ccb668e5bbd0411c8688d2c6ea
+Document: docs/LibraryManagement_Final_Report.docx
+Renderer: LibreOffice 26.8.3.1, --headless --convert-to pdf, temporary isolated profile.
+Visual inspection: all 8 rendered A4 pages reviewed; final centered cover, figures, captions, tables, spacing and page numbering verified. No clipping or overlapping labels found.
+Rendering inspection: native macOS PDFKit rendered PDF pages to temporary PNGs, without GUI automation.
+Page count: 8 including cover; cover has no running header/footer; numbered body pages 2–8 of 8.
+DOCX: ZIP integrity and every XML/relationship part parse; 5 embedded PNGs (logo plus four UML diagrams); all image relationships resolve internally.
+Required areas: Design Overview, Patterns, Exceptions, SOLID, Testing — present.
+Academic identity: university, course, student, instructor and December 2026 submission verified against supplied request.
+Logo: supplied docs/assets/arel.png preserved byte-for-byte; aspect ratio retained.
+UML: four editable SVG files; inheritance, Strategy realization and exception hierarchy checked against the 22 top-level source types plus private Library.FineAccount.
+Java/tests: all 31 source/test files match previously committed SHA-256 inputs; src, pom.xml, README.md and .gitignore unchanged.
+Java 17 mvn clean test: BUILD SUCCESS; 124 tests, zero failures/errors/skips; see day9-test-results.txt.
+Scope: documentation, supplied logo and UML assets only; no project dependency, business-rule or Git-history changes.
+No AppleScript, System Events or GUI automation used.
+Staging policy: explicit intended documentation/asset paths only; no temporary generator, PDF preview or Word owner-lock file.
+Remaining gap: no verified student number available; omitted. No code-coverage percentage is asserted because no instrumented coverage report exists.
+DOCX SHA-256: 084c63e3f307cf4e1bb238f289d07fe25e192b1847b1c1d707a58bdedd16c4b0
