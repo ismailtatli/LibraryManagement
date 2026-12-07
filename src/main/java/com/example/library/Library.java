@@ -73,6 +73,8 @@ public final class Library {
                 if (loan.getPatronId().equals(patronId)) {
                     activeLoanCount++;
                 }
+            } else if (loan.getItem().getId().equals(itemId) && borrowDate.isBefore(loan.getReturnDate())) {
+                throw new InvalidInputException("Borrow date must not precede the item's previous return.");
             }
         }
         if (activeLoanCount >= patron.getMaxActiveLoans() || !patron.canBorrow(activeLoanCount)) {

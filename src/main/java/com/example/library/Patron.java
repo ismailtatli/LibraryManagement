@@ -39,6 +39,9 @@ public final class Patron {
     }
 
     public boolean canBorrow(int activeLoanCount) {
+        if (activeLoanCount < 0) {
+            throw new InvalidInputException("Active loan count must not be negative.");
+        }
         return policy.canBorrow(activeLoanCount);
     }
 }

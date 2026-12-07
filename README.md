@@ -1,6 +1,6 @@
 # Library Management
 
-Advanced OOP project using Java 17, Maven, and JUnit 5. Day 7 adds fines and payments.
+Advanced OOP project using Java 17, Maven, and JUnit 5. Day 8 audits logic and SOLID.
 
 ## Requirements
 
@@ -90,6 +90,8 @@ limit raises `LoanLimitExceededException`. Unknown IDs raise
 and dates whose due date would overflow raise `InvalidInputException`.
 Due dates use the registered item's period. Past and future borrow dates are
 accepted: no system-clock comparison is made.
+Reborrowing cannot be dated before that item's previous return
+(`InvalidInputException`); borrowing on the return date is allowed.
 
 Failed requests leave registrations and loan history unchanged.
 `getLoanHistory()` returns an unmodifiable snapshot of all recorded loans in
@@ -147,3 +149,26 @@ These custom exceptions extend `LibraryException`.
 
 Accounts and payment totals remain private. Failed assessments, payments, and
 returns preserve balances, loan history, availability, and borrowing capacity.
+
+## Day 8 audit
+
+The audit covers the Day 1–7 requirements recorded here; no separate assignment
+rubric is included in this repository.
+
+| Area | Result and evidence |
+| --- | --- |
+| Entities and rules | PASS: abstract items, three item types, immutable identity, loan snapshots, patron strategies and documented periods/rates. |
+| Registration and borrowing | PASS: unique IDs, registered lookups, one active loan per item, exact limits and due dates; rejection preserves state. |
+| Returns and history | PASS: dated returns, released capacity, immutable history snapshots, safe reborrowing and rejection of overlapping dates. |
+| Fines and payments | PASS: cumulative assessments, frozen returned fines, partial/full payments, no duplicate debt or negative balance. |
+| Public business API and exceptions | PASS: success and applicable failure paths have JUnit coverage; all concrete custom exceptions are exercised. Pure getters have value assertions. |
+| SOLID and patterns | PASS for this scope: item polymorphism and the PatronPolicy Strategy provide extension points; orchestration depends on these abstractions. Small policy interfaces and encapsulated records avoid exposing storage. Library owns workflow consistency; no extra service layers are needed for this scope. |
+
+Regression tests reproduce and prevent backdated overlapping reborrowing and
+negative-count validation bypass through a custom policy. Additional tests cover
+rejected reductions of assessed debt, invalid fine dates after return and zero
+rates. Existing tests and public signatures remain unchanged.
+
+Scope limitation: Library is an in-memory, single-threaded domain coordinator;
+concurrent access is not supported or tested. Full assignment compliance still
+requires comparison with the original rubric if it contains additional rules.
