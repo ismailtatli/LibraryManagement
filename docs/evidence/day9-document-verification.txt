@@ -1,0 +1,13 @@
+Day 9 DOCX verification
+Result: PASS
+Verifier: Microsoft Word, exported to temporary PDF and rendered with macOS PDFKit.
+Layout: 7 pages; page 2 landscape, other pages portrait.
+Visual review: all page layouts inspected; final page 1 accounting paragraph fits without clipping.
+Page numbers: extracted PDF text confirms Page 1 of 7 through Page 7 of 7.
+DOCX package: ZIP integrity and all XML/relationship parts parse successfully.
+Figures: 2 embedded PNG UML diagrams, with matching standalone SVG documentation assets.
+Content: all five required sections and every top-level source class are represented.
+Java source/test files: all 31 input hashes match docs/evidence/day9-test-results.txt.
+Project dependencies: unchanged; report generation used preinstalled tooling only.
+Scope gaps: no original assignment rubric or instrumented code-coverage percentage is available.
+DOCX SHA-256: 67ae894bdd167d9315bc823455925623505022ccb668e5bbd0411c8688d2c6ea

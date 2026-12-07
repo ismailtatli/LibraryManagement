@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="500" viewBox="0 0 1400 500">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="450" y="20" width="500" height="205" fill="white" stroke="#406078" stroke-width="2"/><rect x="450" y="20" width="500" height="48" fill="#EAF1F6" stroke="#406078"/>
+<text x="462" y="54" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#182B3A">LibraryItem «abstract»</text>
+<text x="462" y="104" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#182B3A">- id: String {final}</text>
+<text x="462" y="135" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#182B3A">- title: String {final}</text>
+<text x="462" y="166" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#182B3A">+ getLoanPeriodDays(): int {abstract}</text>
+<rect x="10" y="330" width="440" height="130" fill="white" stroke="#406078" stroke-width="2"/><rect x="10" y="330" width="440" height="48" fill="#EAF1F6" stroke="#406078"/>
+<text x="22" y="364" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#182B3A">Book «final»</text>
+<text x="22" y="413" font-family="Arial,sans-serif" font-size="24" font-weight="normal" fill="#182B3A">+ getLoanPeriodDays(): int</text>
+<text x="22" y="443" font-family="Arial,sans-serif" font-size="24" font-weight="normal" fill="#182B3A">{project value: 14 days}</text>
+<polyline points="230,330 230,275 700,275 700,225" fill="none" stroke="#406078" stroke-width="2"/>
+<rect x="480" y="330" width="440" height="130" fill="white" stroke="#406078" stroke-width="2"/><rect x="480" y="330" width="440" height="48" fill="#EAF1F6" stroke="#406078"/>
+<text x="492" y="364" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#182B3A">Dvd «final»</text>
+<text x="492" y="413" font-family="Arial,sans-serif" font-size="24" font-weight="normal" fill="#182B3A">+ getLoanPeriodDays(): int</text>
+<text x="492" y="443" font-family="Arial,sans-serif" font-size="24" font-weight="normal" fill="#182B3A">{project value: 7 days}</text>
+<polyline points="700,330 700,275 700,275 700,225" fill="none" stroke="#406078" stroke-width="2"/>
+<rect x="950" y="330" width="440" height="130" fill="white" stroke="#406078" stroke-width="2"/><rect x="950" y="330" width="440" height="48" fill="#EAF1F6" stroke="#406078"/>
+<text x="962" y="364" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#182B3A">Magazine «final»</text>
+<text x="962" y="413" font-family="Arial,sans-serif" font-size="24" font-weight="normal" fill="#182B3A">+ getLoanPeriodDays(): int</text>
+<text x="962" y="443" font-family="Arial,sans-serif" font-size="24" font-weight="normal" fill="#182B3A">{project value: 3 days}</text>
+<polyline points="1170,330 1170,275 700,275 700,225" fill="none" stroke="#406078" stroke-width="2"/>
+<polygon points="700,225 688,247 712,247" fill="white" stroke="#406078" stroke-width="2"/>
+<text x="20" y="493" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#182B3A">Solid hollow triangle = class generalization; id/title getters omitted for readability.</text>
+</svg>

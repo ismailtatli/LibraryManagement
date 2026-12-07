@@ -1,0 +1,55 @@
+LibraryManagement — Day 9 verification evidence
+Implementation revision: a410ac3e0f6027ef3aeb412c5f7cc3421aaba373
+Command: JAVA_HOME=/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home /opt/homebrew/bin/mvn -B clean test
+Verified result: BUILD SUCCESS; process exit code 0
+Build finished: 2026-12-08T01:40:11+03:00 (Europe/Istanbul)
+Runtime: Homebrew OpenJDK 17.0.21.1; Apache Maven 3.10.2; macOS aarch64
+JUnit Jupiter 5.11.4; Surefire 3.5.2; compiler release 17
+Counts below are extracted from the fresh Maven Surefire XML reports.
+Test counts include parameterized invocations; they are not coverage percentages.
+
+Suite | Tests | Failures | Errors | Skipped
+AuditRegressionTest | 7 | 0 | 0 | 0
+BorrowingTest | 18 | 0 | 0 | 0
+FinePaymentTest | 30 | 0 | 0 | 0
+LibraryItemTest | 6 | 0 | 0 | 0
+LibraryTest | 15 | 0 | 0 | 0
+LoanTest | 12 | 0 | 0 | 0
+PatronPolicyTest | 6 | 0 | 0 | 0
+PatronTest | 14 | 0 | 0 | 0
+ReturnTest | 16 | 0 | 0 | 0
+
+TOTAL | 124 | 0 | 0 | 0
+
+SHA-256 of the unchanged Java source and test inputs:
+d172e7ea1e8720ef6ced8bfb88e8654d014c0fc3e88630f7e4ca80a690713773  src/main/java/com/example/library/AlreadyReturnedException.java
+445253c1ccdb403b23b2acbde15075e060a79046eb6cfa2d608a36030f1e4c3d  src/main/java/com/example/library/Book.java
+e4ce69cfe326393287975c1695138c4e107e24d48dcc4d350f64731f0e09d2b1  src/main/java/com/example/library/DuplicateIdException.java
+95fbc418b12a037ccc69f1aa9a7b566df1aeed7251876657f8111d319da2fa4e  src/main/java/com/example/library/Dvd.java
+9b8744affc4f5c903f370f528f4bdb7afb3b578f04a4dab8f38f1b7269cd1929  src/main/java/com/example/library/FacultyPolicy.java
+3da987bd88c369c06bc62350c5dcaf6363d5c8931bb54e7c61e779b59be9f53a  src/main/java/com/example/library/InvalidFineStateException.java
+c9b10f049e04a901dcd23999a0f403f88b34a1ca04586687041c3ea24b21a870  src/main/java/com/example/library/InvalidInputException.java
+e3adee0e4095ff3774973e0c62dfc95c641d0b5cbce319a1914d4a5bd3df013b  src/main/java/com/example/library/InvalidPaymentException.java
+a09b8128c374723cb672c28280fbfaf0e1c73094fef8f4c223335109f0a439e5  src/main/java/com/example/library/InvalidReturnException.java
+d2be54f7a7610f5c79c79db0b60aa66df72a318f60f617453285af88aeb84c9e  src/main/java/com/example/library/ItemUnavailableException.java
+2beb266536ef66437115c53c25f98599af8350723be0fbf237af86ffc507bdc4  src/main/java/com/example/library/Library.java
+ec8a1fceb016a5df65b177d21c758aa3f450c23840c31b5b9f7d03a3f2a3ecae  src/main/java/com/example/library/LibraryException.java
+899ec47b57c4ce678701280fc3e450983ba2e277b613321483285eb3c95fe95e  src/main/java/com/example/library/LibraryItem.java
+4abb6179552c8b8aab8dbb52a09d6c2109c71b0d58db356e4e69b15818d335cd  src/main/java/com/example/library/Loan.java
+1dc012e01424d243b3891e88f30f7714517dc84d9f633a421e908a4b7270ca19  src/main/java/com/example/library/LoanLimitExceededException.java
+abe2559990ee44c0a48c350997f3b70f447bdf16f726ca13ac87de5478011925  src/main/java/com/example/library/LoanNotFoundException.java
+7d72b84c387852ce40324d6f2cbf70dda2a634f10920c2f61f1c11c169db9450  src/main/java/com/example/library/Magazine.java
+dd66e35aea18a66fc01a91cd3ab74010c58565f360355ac25578e06efcb8e45e  src/main/java/com/example/library/OverpaymentException.java
+9baed33278a72f96555f55b515d1e63bb71376bc78ad7635500e890874e67f13  src/main/java/com/example/library/Patron.java
+262cf13ea7c4e29c4641ce71162bf0a4a2f9449fc97ec7bf4ff110a7532e23a8  src/main/java/com/example/library/PatronPolicy.java
+12925f23505171d0f95da1ea16c064b5ed9029a44e95c7ab6a212b1f2494565a  src/main/java/com/example/library/RecordNotFoundException.java
+905bc7265a7ff952ad0d65275c9828d997aef9103088b77ece6186212f70f199  src/main/java/com/example/library/StudentPolicy.java
+db09354e514bd1de29e19bb63c1d92f6b4510016ee3f41002d2a6dfa7acd70b9  src/test/java/com/example/library/AuditRegressionTest.java
+a674c64a4ed899c8ba895df98837b06381fce9646458969984d766fcd11cd520  src/test/java/com/example/library/BorrowingTest.java
+75641969746eac5c58d892b985ef99e096bb74a256d6e2ef1c9df5b499f8e18d  src/test/java/com/example/library/FinePaymentTest.java
+b08ac984bd8ee85bc2b8d5c5afd4d0f32cd856d244cfe316e63c70f68dab8349  src/test/java/com/example/library/LibraryItemTest.java
+1b1e14a3e80afb8ee827afa610ded4a2dcba2bfa7c9f6edb9bf6622d15a9498e  src/test/java/com/example/library/LibraryTest.java
+3fa85b11279a088e4322d766c88c9ab1e2062cad22515092fbb3a758ad1c847f  src/test/java/com/example/library/LoanTest.java
+1df3dfa1839f803cf3edc162d73f5f26596a5c60fec42c42466988362d597858  src/test/java/com/example/library/PatronPolicyTest.java
+bcf5ec9061c04158e536fbd7661a6777f7ceeeadb0ccd91b5d7a8e63ea4f90ec  src/test/java/com/example/library/PatronTest.java
+4a04eee27f4b97d5777e4f39a514964de6c9aed1df5996f6ac68be92b19ef3d2  src/test/java/com/example/library/ReturnTest.java
