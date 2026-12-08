@@ -1,58 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1070" viewBox="0 0 1600 1070" role="img" aria-labelledby="title desc">
-<title id="title">core-class-model</title>
-<desc id="desc">Source-derived UML, selected members; 6.7-inch print width. Open association arrowheads differ from hollow generalization triangles.</desc>
-<metadata>{"nodes": ["Library", "LibraryItem", "Loan", "Patron"], "relations": [["Library", "LibraryItem", "association"], ["Library", "Loan", "association"], ["Library", "Patron", "association"]], "geometryChecks": "no class/connector/text intersections; no collinear overlaps; only declared tree junctions", "minimumFontPointsAt6_7Inches": 9.65}</metadata>
-<rect width="100%" height="100%" fill="white"/>
-<g id="Library" data-class="Library"><rect x="400" y="20" width="800" height="490" fill="white" stroke="#17324D" stroke-width="3"/><rect x="400" y="20" width="800" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
-<text x="732.00" y="69" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">Library</text>
-<text x="420.00" y="135" font-family="Arial,sans-serif" font-size="34" fill="#243440">- items: Map&lt;String, LibraryItem&gt;</text>
-<text x="420.00" y="175" font-family="Arial,sans-serif" font-size="34" fill="#243440">- patrons: Map&lt;String, Patron&gt;</text>
-<text x="420.00" y="215" font-family="Arial,sans-serif" font-size="34" fill="#243440">- loanHistory: List&lt;Loan&gt;</text>
-<polyline points="400,235 1200,235" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<text x="420.00" y="279" font-family="Arial,sans-serif" font-size="34" fill="#243440">+ addItem(…): void</text>
-<text x="420.00" y="319" font-family="Arial,sans-serif" font-size="34" fill="#243440">+ registerPatron(…): void</text>
-<text x="420.00" y="359" font-family="Arial,sans-serif" font-size="34" fill="#243440">+ borrowItem(…): Loan</text>
-<text x="420.00" y="399" font-family="Arial,sans-serif" font-size="34" fill="#243440">+ returnItem(…): Loan</text>
-<text x="420.00" y="439" font-family="Arial,sans-serif" font-size="34" fill="#243440">+ calculateFine(…): BigDecimal</text>
-<text x="420.00" y="479" font-family="Arial,sans-serif" font-size="34" fill="#243440">+ payFine(…): BigDecimal</text>
-</g>
-<g id="LibraryItem" data-class="LibraryItem"><rect x="30" y="700" width="460" height="340" fill="white" stroke="#17324D" stroke-width="3"/><rect x="30" y="700" width="460" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
-<text x="159.25" y="749" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-style="italic">LibraryItem</text>
-<text x="50.00" y="815" font-family="Arial,sans-serif" font-size="32" fill="#243440">- id: String {final}</text>
-<text x="50.00" y="855" font-family="Arial,sans-serif" font-size="32" fill="#243440">- title: String {final}</text>
-<polyline points="30,875 490,875" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<text x="50.00" y="919" font-family="Arial,sans-serif" font-size="32" fill="#243440" font-style="italic">+ getLoanPeriodDays(): int</text>
-</g>
-<g id="Loan" data-class="Loan"><rect x="570" y="700" width="460" height="340" fill="white" stroke="#17324D" stroke-width="3"/><rect x="570" y="700" width="460" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
-<text x="752.00" y="749" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">Loan</text>
-<text x="590.00" y="815" font-family="Arial,sans-serif" font-size="32" fill="#243440">- item: LibraryItem</text>
-<text x="590.00" y="855" font-family="Arial,sans-serif" font-size="32" fill="#243440">- patronId: String</text>
-<text x="590.00" y="895" font-family="Arial,sans-serif" font-size="32" fill="#243440">- dueDate: LocalDate</text>
-<text x="590.00" y="935" font-family="Arial,sans-serif" font-size="32" fill="#243440">- returnDate: LocalDate [0..1]</text>
-<polyline points="570,955 1030,955" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<text x="590.00" y="999" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ isReturned(): boolean</text>
-</g>
-<g id="Patron" data-class="Patron"><rect x="1110" y="700" width="460" height="340" fill="white" stroke="#17324D" stroke-width="3"/><rect x="1110" y="700" width="460" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
-<text x="1276.50" y="749" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">Patron</text>
-<text x="1130.00" y="815" font-family="Arial,sans-serif" font-size="32" fill="#243440">- id: String</text>
-<text x="1130.00" y="855" font-family="Arial,sans-serif" font-size="32" fill="#243440">- name: String</text>
-<text x="1130.00" y="895" font-family="Arial,sans-serif" font-size="32" fill="#243440">- policy: PatronPolicy {final}</text>
-<polyline points="1110,915 1570,915" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<text x="1130.00" y="959" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ canBorrow(int): boolean</text>
-</g>
-<g data-source="Library" data-target="LibraryItem" data-kind="association">
-<polyline points="500,510 500,605 260,605 260,700" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polyline points="246,675 260,700 274,675" fill="none" stroke="#17324D" stroke-width="3"/>
-</g>
-<text x="292.00" y="670" font-family="Arial,sans-serif" font-size="34" fill="#243440">0..*</text>
-<g data-source="Library" data-target="Loan" data-kind="association">
-<polyline points="800,510 800,700" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polyline points="786,675 800,700 814,675" fill="none" stroke="#17324D" stroke-width="3"/>
-</g>
-<text x="832.00" y="670" font-family="Arial,sans-serif" font-size="34" fill="#243440">0..*</text>
-<g data-source="Library" data-target="Patron" data-kind="association">
-<polyline points="1100,510 1100,605 1340,605 1340,700" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polyline points="1326,675 1340,700 1354,675" fill="none" stroke="#17324D" stroke-width="3"/>
-</g>
-<text x="1372.00" y="670" font-family="Arial,sans-serif" font-size="34" fill="#243440">0..*</text>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="790" viewBox="0 0 1380 790">
+  <rect x="0" y="0" width="1380" height="790" fill="#FAFBFC"/>
+  <g id="Library">
+    <rect x="433" y="44" width="520" height="360" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="430" y="40" width="520" height="360" rx="6" ry="6" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.8"/>
+    <rect x="430" y="40" width="520" height="42" rx="6" ry="6" fill="#EEF3F8" stroke="#1B365D" stroke-width="1.8"/>
+    <rect x="430.9" y="76" width="518.2" height="6" fill="#EEF3F8" stroke="none"/>
+    <line x1="430" y1="82" x2="950" y2="82" stroke="#1B365D" stroke-width="1.5"/>
+    <text x="690.0" y="67" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">Library</text>
+    <text x="446" y="102" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- items: Map&lt;String, LibraryItem&gt;</text>
+    <text x="446" y="124" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- patrons: Map&lt;String, Patron&gt;</text>
+    <text x="446" y="146" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- loanHistory: List&lt;Loan&gt;</text>
+    <text x="446" y="168" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- fineAccounts: Map&lt;String, FineAccount&gt;</text>
+    <line x1="431" y1="186" x2="949" y2="186" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="446" y="206" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ addItem(LibraryItem): void</text>
+    <text x="446" y="228" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ registerPatron(Patron): void</text>
+    <text x="446" y="250" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ borrowItem(String, String, LocalDate): Loan</text>
+    <text x="446" y="272" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ returnItem(String, LocalDate): Loan</text>
+    <text x="446" y="294" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ calculateFine(String, LocalDate): BigDecimal</text>
+    <text x="446" y="316" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ assessFine(String, LocalDate): BigDecimal</text>
+    <text x="446" y="338" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getOutstandingFine(String): BigDecimal</text>
+    <text x="446" y="360" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ payFine(String, BigDecimal): BigDecimal</text>
+    <text x="446" y="382" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getLoanHistory(): List&lt;Loan&gt;</text>
+  </g>
+  <g id="LibraryItem">
+    <rect x="68" y="499" width="360" height="194" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="65" y="495" width="360" height="194" rx="6" ry="6" fill="#FFFFFF" stroke="#9E7B34" stroke-width="1.8"/>
+    <rect x="65" y="495" width="360" height="52" rx="6" ry="6" fill="#FBF7EE" stroke="#9E7B34" stroke-width="1.8"/>
+    <rect x="65.9" y="541" width="358.2" height="6" fill="#FBF7EE" stroke="none"/>
+    <line x1="65" y1="547" x2="425" y2="547" stroke="#9E7B34" stroke-width="1.5"/>
+    <text x="245.0" y="514" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="11.5" letter-spacing="0.4" fill="#475569">«abstract»</text>
+    <text x="245.0" y="535" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" font-style="italic" fill="#10233F">LibraryItem</text>
+    <text x="81" y="567" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- id: String {final}</text>
+    <text x="81" y="589" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- title: String {final}</text>
+    <line x1="66" y1="607" x2="424" y2="607" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="81" y="627" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getId(): String</text>
+    <text x="81" y="649" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getTitle(): String</text>
+    <text x="81" y="671" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" font-style="italic" fill="#0F172A">+ getLoanPeriodDays(): int</text>
+  </g>
+  <g id="Loan">
+    <rect x="513" y="499" width="360" height="250" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="510" y="495" width="360" height="250" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="510" y="495" width="360" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="510.9" y="531" width="358.2" height="6" fill="#EDF4F5" stroke="none"/>
+    <line x1="510" y1="537" x2="870" y2="537" stroke="#335C67" stroke-width="1.5"/>
+    <text x="690.0" y="522" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">Loan</text>
+    <text x="526" y="557" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- id: String {final}</text>
+    <text x="526" y="579" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- item: LibraryItem {final}</text>
+    <text x="526" y="601" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- patronId: String {final}</text>
+    <text x="526" y="623" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- borrowDate: LocalDate {final}</text>
+    <text x="526" y="645" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- dueDate: LocalDate {final}</text>
+    <text x="526" y="667" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- returnDate: LocalDate [0..1]</text>
+    <line x1="511" y1="685" x2="869" y2="685" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="526" y="705" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ isReturned(): boolean</text>
+    <text x="526" y="727" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">~ returnedOn(LocalDate): Loan</text>
+  </g>
+  <g id="Patron">
+    <rect x="958" y="499" width="360" height="206" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="955" y="495" width="360" height="206" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="955" y="495" width="360" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="955.9" y="531" width="358.2" height="6" fill="#EDF4F5" stroke="none"/>
+    <line x1="955" y1="537" x2="1315" y2="537" stroke="#335C67" stroke-width="1.5"/>
+    <text x="1135.0" y="522" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">Patron</text>
+    <text x="971" y="557" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- id: String {final}</text>
+    <text x="971" y="579" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- name: String {final}</text>
+    <text x="971" y="601" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- policy: PatronPolicy {final}</text>
+    <line x1="956" y1="619" x2="1314" y2="619" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="971" y="639" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getMaxActiveLoans(): int</text>
+    <text x="971" y="661" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getDailyFineRate(): BigDecimal</text>
+    <text x="971" y="683" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ canBorrow(int): boolean</text>
+  </g>
+  <polyline points="430,220 245,220 245,493" fill="none" stroke="#1B365D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="238.5,483 245,493 251.5,483" fill="none" stroke="#1B365D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="258" y="478" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-weight="bold" font-size="12.5" fill="#1B365D">0..*</text>
+  <line x1="690" y1="400" x2="690" y2="493" fill="none" stroke="#1B365D" stroke-width="1.8" stroke-linecap="round"/>
+  <polyline points="683.5,483 690,493 696.5,483" fill="none" stroke="#1B365D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="703" y="478" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-weight="bold" font-size="12.5" fill="#1B365D">0..*</text>
+  <polyline points="950,220 1135,220 1135,493" fill="none" stroke="#1B365D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="1128.5,483 1135,493 1141.5,483" fill="none" stroke="#1B365D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1148" y="478" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-weight="bold" font-size="12.5" fill="#1B365D">0..*</text>
+  <line x1="510" y1="600" x2="427" y2="600" fill="none" stroke="#1B365D" stroke-width="1.8" stroke-linecap="round"/>
+  <polyline points="437,593.5 427,600 437,606.5" fill="none" stroke="#1B365D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="468.5" y="588" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-weight="bold" font-size="12" fill="#1B365D">item: 1</text>
 </svg>

@@ -1,37 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="610" viewBox="0 0 1600 610" role="img" aria-labelledby="title desc">
-<title id="title">item-hierarchy</title>
-<desc id="desc">Source-derived UML, selected members; 6.7-inch print width. Open association arrowheads differ from hollow generalization triangles.</desc>
-<metadata>{"nodes": ["LibraryItem", "Book", "Dvd", "Magazine"], "relations": [["Book", "LibraryItem", "generalization"], ["Dvd", "LibraryItem", "generalization"], ["Magazine", "LibraryItem", "generalization"]], "geometryChecks": "no class/connector/text intersections; no collinear overlaps; only declared tree junctions", "minimumFontPointsAt6_7Inches": 9.65}</metadata>
-<rect width="100%" height="100%" fill="white"/>
-<g id="LibraryItem" data-class="LibraryItem"><rect x="480" y="20" width="640" height="250" fill="white" stroke="#17324D" stroke-width="3"/><rect x="480" y="20" width="640" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
-<text x="699.25" y="69" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-style="italic">LibraryItem</text>
-<text x="500.00" y="135" font-family="Arial,sans-serif" font-size="32" fill="#243440">- id: String {final}</text>
-<text x="500.00" y="175" font-family="Arial,sans-serif" font-size="32" fill="#243440">- title: String {final}</text>
-<polyline points="480,195 1120,195" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<text x="500.00" y="239" font-family="Arial,sans-serif" font-size="32" fill="#243440" font-style="italic">+ getLoanPeriodDays(): int</text>
-</g>
-<g id="Book" data-class="Book"><rect x="30" y="430" width="460" height="150" fill="white" stroke="#17324D" stroke-width="3"/><rect x="30" y="430" width="460" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
-<text x="209.75" y="479" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">Book</text>
-<text x="50.00" y="545" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ getLoanPeriodDays(): int</text>
-</g>
-<g id="Dvd" data-class="Dvd"><rect x="570" y="430" width="460" height="150" fill="white" stroke="#17324D" stroke-width="3"/><rect x="570" y="430" width="460" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
-<text x="762.00" y="479" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">Dvd</text>
-<text x="590.00" y="545" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ getLoanPeriodDays(): int</text>
-</g>
-<g id="Magazine" data-class="Magazine"><rect x="1110" y="430" width="460" height="150" fill="white" stroke="#17324D" stroke-width="3"/><rect x="1110" y="430" width="460" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
-<text x="1249.50" y="479" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">Magazine</text>
-<text x="1130.00" y="545" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ getLoanPeriodDays(): int</text>
-</g>
-<g data-source="Book" data-target="LibraryItem" data-kind="generalization">
-<polyline points="260,430 260,345 620,345 620,300" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polygon points="620,270 602,300 638,300" fill="white" stroke="#17324D" stroke-width="3"/>
-</g>
-<g data-source="Dvd" data-target="LibraryItem" data-kind="generalization">
-<polyline points="800,430 800,300" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polygon points="800,270 782,300 818,300" fill="white" stroke="#17324D" stroke-width="3"/>
-</g>
-<g data-source="Magazine" data-target="LibraryItem" data-kind="generalization">
-<polyline points="1340,430 1340,345 980,345 980,300" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polygon points="980,270 962,300 998,300" fill="white" stroke="#17324D" stroke-width="3"/>
-</g>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="490" viewBox="0 0 1280 490">
+  <rect x="0" y="0" width="1280" height="490" fill="#FAFBFC"/>
+  <g id="LibraryItem">
+    <rect x="443" y="44" width="400" height="194" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="440" y="40" width="400" height="194" rx="6" ry="6" fill="#FFFFFF" stroke="#9E7B34" stroke-width="1.8"/>
+    <rect x="440" y="40" width="400" height="52" rx="6" ry="6" fill="#FBF7EE" stroke="#9E7B34" stroke-width="1.8"/>
+    <rect x="440.9" y="86" width="398.2" height="6" fill="#FBF7EE" stroke="none"/>
+    <line x1="440" y1="92" x2="840" y2="92" stroke="#9E7B34" stroke-width="1.5"/>
+    <text x="640.0" y="59" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="11.5" letter-spacing="0.4" fill="#475569">«abstract»</text>
+    <text x="640.0" y="80" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" font-style="italic" fill="#10233F">LibraryItem</text>
+    <text x="456" y="112" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- id: String {final}</text>
+    <text x="456" y="134" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- title: String {final}</text>
+    <line x1="441" y1="152" x2="839" y2="152" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="456" y="172" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getId(): String</text>
+    <text x="456" y="194" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getTitle(): String</text>
+    <text x="456" y="216" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" font-style="italic" fill="#0F172A">+ getLoanPeriodDays(): int</text>
+  </g>
+  <g id="Book">
+    <rect x="73" y="334" width="340" height="108" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="70" y="330" width="340" height="108" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="70" y="330" width="340" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="70.9" y="366" width="338.2" height="6" fill="#EDF4F5" stroke="none"/>
+    <line x1="70" y1="372" x2="410" y2="372" stroke="#335C67" stroke-width="1.5"/>
+    <text x="240.0" y="357" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">Book</text>
+    <text x="86" y="392" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getLoanPeriodDays(): int</text>
+    <line x1="84" y1="410" x2="396" y2="410" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="240.0" y="428" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Loan period: 14 calendar days</text>
+  </g>
+  <line x1="240.00" y1="330.00" x2="496.78" y2="240.60" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="510.00,236.00 499.63,248.80 493.92,232.41" fill="#FFFFFF" stroke="#9E7B34" stroke-width="1.8" stroke-linejoin="miter"/>
+  <g id="Dvd">
+    <rect x="473" y="334" width="340" height="108" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="470" y="330" width="340" height="108" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="470" y="330" width="340" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="470.9" y="366" width="338.2" height="6" fill="#EDF4F5" stroke="none"/>
+    <line x1="470" y1="372" x2="810" y2="372" stroke="#335C67" stroke-width="1.5"/>
+    <text x="640.0" y="357" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">Dvd</text>
+    <text x="486" y="392" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getLoanPeriodDays(): int</text>
+    <line x1="484" y1="410" x2="796" y2="410" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="640.0" y="428" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Loan period: 7 calendar days</text>
+  </g>
+  <line x1="640.00" y1="330.00" x2="640.00" y2="250.00" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="640.00,236.00 648.68,250.00 631.32,250.00" fill="#FFFFFF" stroke="#9E7B34" stroke-width="1.8" stroke-linejoin="miter"/>
+  <g id="Magazine">
+    <rect x="873" y="334" width="340" height="108" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="870" y="330" width="340" height="108" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="870" y="330" width="340" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="870.9" y="366" width="338.2" height="6" fill="#EDF4F5" stroke="none"/>
+    <line x1="870" y1="372" x2="1210" y2="372" stroke="#335C67" stroke-width="1.5"/>
+    <text x="1040.0" y="357" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">Magazine</text>
+    <text x="886" y="392" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getLoanPeriodDays(): int</text>
+    <line x1="884" y1="410" x2="1196" y2="410" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="1040.0" y="428" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Loan period: 3 calendar days</text>
+  </g>
+  <line x1="1040.00" y1="330.00" x2="783.22" y2="240.60" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="770.00,236.00 786.08,232.41 780.37,248.80" fill="#FFFFFF" stroke="#9E7B34" stroke-width="1.8" stroke-linejoin="miter"/>
 </svg>

@@ -1,41 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc">
-<title id="title">patron-policy-strategy</title>
-<desc id="desc">Source-derived UML, selected members; 6.7-inch print width. Open association arrowheads differ from hollow generalization triangles.</desc>
-<metadata>{"nodes": ["Patron", "PatronPolicy", "StudentPolicy", "FacultyPolicy"], "relations": [["Patron", "PatronPolicy", "association"], ["StudentPolicy", "PatronPolicy", "realization"], ["FacultyPolicy", "PatronPolicy", "realization"]], "geometryChecks": "no class/connector/text intersections; no collinear overlaps; only declared tree junctions", "minimumFontPointsAt6_7Inches": 9.65}</metadata>
-<rect width="100%" height="100%" fill="white"/>
-<g id="Patron" data-class="Patron"><rect x="480" y="20" width="640" height="210" fill="white" stroke="#17324D" stroke-width="3"/><rect x="480" y="20" width="640" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
-<text x="736.50" y="69" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">Patron</text>
-<text x="500.00" y="135" font-family="Arial,sans-serif" font-size="32" fill="#243440">- policy: PatronPolicy {final}</text>
-<polyline points="480,155 1120,155" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<text x="500.00" y="199" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ canBorrow(int): boolean</text>
-</g>
-<g id="PatronPolicy" data-class="PatronPolicy"><rect x="480" y="320" width="640" height="220" fill="white" stroke="#17324D" stroke-width="3"/><rect x="480" y="320" width="640" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
-<text x="565.50" y="369" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">«interface» PatronPolicy</text>
-<text x="500.00" y="435" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ getMaxActiveLoans(): int</text>
-<text x="500.00" y="475" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ getDailyFineRate(): BigDecimal</text>
-<text x="500.00" y="515" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ canBorrow(int): boolean {default}</text>
-</g>
-<g data-source="Patron" data-target="PatronPolicy" data-kind="association">
-<polyline points="800,230 800,320" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polyline points="786,295 800,320 814,295" fill="none" stroke="#17324D" stroke-width="3"/>
-</g>
-<text x="832.00" y="290" font-family="Arial,sans-serif" font-size="34" fill="#243440">1</text>
-<g id="StudentPolicy" data-class="StudentPolicy"><rect x="40" y="710" width="640" height="180" fill="white" stroke="#17324D" stroke-width="3"/><rect x="40" y="710" width="640" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
-<text x="226.25" y="759" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">StudentPolicy</text>
-<text x="60.00" y="825" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ getMaxActiveLoans(): int</text>
-<text x="60.00" y="865" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ getDailyFineRate(): BigDecimal</text>
-</g>
-<g id="FacultyPolicy" data-class="FacultyPolicy"><rect x="920" y="710" width="640" height="180" fill="white" stroke="#17324D" stroke-width="3"/><rect x="920" y="710" width="640" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
-<text x="1110.50" y="759" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">FacultyPolicy</text>
-<text x="940.00" y="825" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ getMaxActiveLoans(): int</text>
-<text x="940.00" y="865" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ getDailyFineRate(): BigDecimal</text>
-</g>
-<g data-source="StudentPolicy" data-target="PatronPolicy" data-kind="realization">
-<polyline points="360,710 360,625 640,625 640,570" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter" stroke-dasharray="12 9"/>
-<polygon points="640,540 622,570 658,570" fill="white" stroke="#17324D" stroke-width="3"/>
-</g>
-<g data-source="FacultyPolicy" data-target="PatronPolicy" data-kind="realization">
-<polyline points="1240,710 1240,625 960,625 960,570" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter" stroke-dasharray="12 9"/>
-<polygon points="960,540 942,570 978,570" fill="white" stroke="#17324D" stroke-width="3"/>
-</g>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="540" viewBox="0 0 1380 540">
+  <rect x="0" y="0" width="1380" height="540" fill="#FAFBFC"/>
+  <g id="Patron">
+    <rect x="73" y="49" width="400" height="206" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="70" y="45" width="400" height="206" rx="6" ry="6" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.8"/>
+    <rect x="70" y="45" width="400" height="42" rx="6" ry="6" fill="#EEF3F8" stroke="#1B365D" stroke-width="1.8"/>
+    <rect x="70.9" y="81" width="398.2" height="6" fill="#EEF3F8" stroke="none"/>
+    <line x1="70" y1="87" x2="470" y2="87" stroke="#1B365D" stroke-width="1.5"/>
+    <text x="270.0" y="72" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">Patron</text>
+    <text x="86" y="107" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- id: String {final}</text>
+    <text x="86" y="129" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- name: String {final}</text>
+    <text x="86" y="151" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- policy: PatronPolicy {final}</text>
+    <line x1="71" y1="169" x2="469" y2="169" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="86" y="189" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getMaxActiveLoans(): int</text>
+    <text x="86" y="211" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getDailyFineRate(): BigDecimal</text>
+    <text x="86" y="233" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ canBorrow(int): boolean</text>
+  </g>
+  <g id="PatronPolicy">
+    <rect x="673" y="49" width="520" height="134" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="670" y="45" width="520" height="134" rx="6" ry="6" fill="#FFFFFF" stroke="#9E7B34" stroke-width="1.8"/>
+    <rect x="670" y="45" width="520" height="52" rx="6" ry="6" fill="#FBF7EE" stroke="#9E7B34" stroke-width="1.8"/>
+    <rect x="670.9" y="91" width="518.2" height="6" fill="#FBF7EE" stroke="none"/>
+    <line x1="670" y1="97" x2="1190" y2="97" stroke="#9E7B34" stroke-width="1.5"/>
+    <text x="930.0" y="64" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="11.5" letter-spacing="0.4" fill="#475569">«interface»</text>
+    <text x="930.0" y="85" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" font-style="italic" fill="#10233F">PatronPolicy</text>
+    <text x="686" y="117" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" font-style="italic" fill="#0F172A">+ getMaxActiveLoans(): int</text>
+    <text x="686" y="139" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" font-style="italic" fill="#0F172A">+ getDailyFineRate(): BigDecimal</text>
+    <text x="686" y="161" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ canBorrow(int): boolean {default}</text>
+  </g>
+  <line x1="470" y1="112" x2="668" y2="112" fill="none" stroke="#1B365D" stroke-width="1.8" stroke-linecap="round"/>
+  <polyline points="658,105.5 668,112 658,118.5" fill="none" stroke="#1B365D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="569" y="99" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">delegates rules</text>
+  <text x="652" y="131" text-anchor="end" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-weight="bold" font-size="12.5" fill="#1B365D">1</text>
+  <g id="StudentPolicy">
+    <rect x="543" y="339" width="360" height="168" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="540" y="335" width="360" height="168" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="540" y="335" width="360" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="540.9" y="371" width="358.2" height="6" fill="#EDF4F5" stroke="none"/>
+    <line x1="540" y1="377" x2="900" y2="377" stroke="#335C67" stroke-width="1.5"/>
+    <text x="720.0" y="362" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">StudentPolicy</text>
+    <text x="556" y="397" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- DAILY_FINE_RATE: BigDecimal</text>
+    <line x1="541" y1="415" x2="899" y2="415" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="556" y="435" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getMaxActiveLoans(): int</text>
+    <text x="556" y="457" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getDailyFineRate(): BigDecimal</text>
+    <line x1="554" y1="475" x2="886" y2="475" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="720.0" y="493" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Max: 3 loans  ·  Rate: TRY 2.00 / day</text>
+  </g>
+  <g id="FacultyPolicy">
+    <rect x="963" y="339" width="360" height="168" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="960" y="335" width="360" height="168" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="960" y="335" width="360" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="960.9" y="371" width="358.2" height="6" fill="#EDF4F5" stroke="none"/>
+    <line x1="960" y1="377" x2="1320" y2="377" stroke="#335C67" stroke-width="1.5"/>
+    <text x="1140.0" y="362" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">FacultyPolicy</text>
+    <text x="976" y="397" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">- DAILY_FINE_RATE: BigDecimal</text>
+    <line x1="961" y1="415" x2="1319" y2="415" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="976" y="435" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getMaxActiveLoans(): int</text>
+    <text x="976" y="457" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ getDailyFineRate(): BigDecimal</text>
+    <line x1="974" y1="475" x2="1306" y2="475" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="1140.0" y="493" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Max: 5 loans  ·  Rate: TRY 1.00 / day</text>
+  </g>
+  <polyline points="720,335 720,262 1140,262 1140,335" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-dasharray="8,6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="930" y1="262" x2="930" y2="195" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-dasharray="8,6" stroke-linecap="round"/>
+  <polygon points="930,181 921.32,195 938.68,195" fill="#FFFFFF" stroke="#9E7B34" stroke-width="1.8" stroke-linejoin="miter"/>
 </svg>

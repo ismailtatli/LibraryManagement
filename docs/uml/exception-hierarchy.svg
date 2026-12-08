@@ -1,68 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" role="img" aria-labelledby="title desc">
-<title id="title">exception-hierarchy</title>
-<desc id="desc">Source-derived UML, selected members; 6.7-inch print width. Open association arrowheads differ from hollow generalization triangles.</desc>
-<metadata>{"nodes": ["RuntimeException", "LibraryException", "AlreadyReturnedException", "DuplicateIdException", "InvalidFineStateException", "InvalidInputException", "InvalidPaymentException", "InvalidReturnException", "ItemUnavailableException", "LoanLimitExceededException", "LoanNotFoundException", "OverpaymentException", "RecordNotFoundException"], "relations": [["LibraryException", "RuntimeException", "generalization"], ["AlreadyReturnedException", "LibraryException", "generalization"], ["DuplicateIdException", "LibraryException", "generalization"], ["InvalidFineStateException", "LibraryException", "generalization"], ["InvalidInputException", "LibraryException", "generalization"], ["InvalidPaymentException", "LibraryException", "generalization"], ["InvalidReturnException", "LibraryException", "generalization"], ["ItemUnavailableException", "LibraryException", "generalization"], ["LoanLimitExceededException", "LibraryException", "generalization"], ["LoanNotFoundException", "LibraryException", "generalization"], ["OverpaymentException", "LibraryException", "generalization"], ["RecordNotFoundException", "LibraryException", "generalization"]], "geometryChecks": "no class/connector/text intersections; no collinear overlaps; only declared tree junctions", "minimumFontPointsAt6_7Inches": 12.06}</metadata>
-<rect width="100%" height="100%" fill="white"/>
-<g id="RuntimeException" data-class="RuntimeException"><rect x="450" y="20" width="700" height="70" fill="white" stroke="#17324D" stroke-width="3"/>
-<text x="623.75" y="69.0" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">RuntimeException</text>
-</g>
-<g id="LibraryException" data-class="LibraryException"><rect x="450" y="150" width="700" height="70" fill="white" stroke="#17324D" stroke-width="3"/>
-<text x="636.00" y="199.0" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">LibraryException</text>
-</g>
-<g data-source="LibraryException" data-target="RuntimeException" data-kind="generalization">
-<polyline points="800,150 800,120" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polygon points="800,90 782,120 818,120" fill="white" stroke="#17324D" stroke-width="3"/>
-</g>
-<g id="AlreadyReturnedException" data-class="AlreadyReturnedException"><rect x="20" y="310" width="700" height="70" fill="white" stroke="#17324D" stroke-width="3"/>
-<text x="112.00" y="359.0" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">AlreadyReturnedException</text>
-</g>
-<g id="DuplicateIdException" data-class="DuplicateIdException"><rect x="880" y="310" width="700" height="70" fill="white" stroke="#17324D" stroke-width="3"/>
-<text x="1025.75" y="359.0" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">DuplicateIdException</text>
-</g>
-<g id="InvalidFineStateException" data-class="InvalidFineStateException"><rect x="20" y="420" width="700" height="70" fill="white" stroke="#17324D" stroke-width="3"/>
-<text x="120.00" y="469.0" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">InvalidFineStateException</text>
-</g>
-<g id="InvalidInputException" data-class="InvalidInputException"><rect x="880" y="420" width="700" height="70" fill="white" stroke="#17324D" stroke-width="3"/>
-<text x="1021.50" y="469.0" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">InvalidInputException</text>
-</g>
-<g id="InvalidPaymentException" data-class="InvalidPaymentException"><rect x="20" y="530" width="700" height="70" fill="white" stroke="#17324D" stroke-width="3"/>
-<text x="126.75" y="579.0" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">InvalidPaymentException</text>
-</g>
-<g id="InvalidReturnException" data-class="InvalidReturnException"><rect x="880" y="530" width="700" height="70" fill="white" stroke="#17324D" stroke-width="3"/>
-<text x="1005.75" y="579.0" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">InvalidReturnException</text>
-</g>
-<g id="ItemUnavailableException" data-class="ItemUnavailableException"><rect x="20" y="640" width="700" height="70" fill="white" stroke="#17324D" stroke-width="3"/>
-<text x="121.00" y="689.0" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">ItemUnavailableException</text>
-</g>
-<g id="LoanLimitExceededException" data-class="LoanLimitExceededException"><rect x="880" y="640" width="700" height="70" fill="white" stroke="#17324D" stroke-width="3"/>
-<text x="944.25" y="689.0" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">LoanLimitExceededException</text>
-</g>
-<g id="LoanNotFoundException" data-class="LoanNotFoundException"><rect x="20" y="750" width="700" height="70" fill="white" stroke="#17324D" stroke-width="3"/>
-<text x="131.25" y="799.0" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">LoanNotFoundException</text>
-</g>
-<g id="OverpaymentException" data-class="OverpaymentException"><rect x="880" y="750" width="700" height="70" fill="white" stroke="#17324D" stroke-width="3"/>
-<text x="1005.50" y="799.0" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">OverpaymentException</text>
-</g>
-<g id="RecordNotFoundException" data-class="RecordNotFoundException"><rect x="450" y="860" width="700" height="70" fill="white" stroke="#17324D" stroke-width="3"/>
-<text x="540.00" y="909.0" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">RecordNotFoundException</text>
-</g>
-<g data-kind="shared-generalization-tree" data-target="LibraryException">
-<polyline points="800,250 800,860" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polygon points="800,220 782,250 818,250" fill="white" stroke="#17324D" stroke-width="3"/>
-<polyline points="720,345 800,345" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polyline points="800,345 880,345" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<circle cx="800" cy="345" r="4" fill="#17324D" data-role="intentional-tree-junction"/>
-<polyline points="720,455 800,455" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polyline points="800,455 880,455" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<circle cx="800" cy="455" r="4" fill="#17324D" data-role="intentional-tree-junction"/>
-<polyline points="720,565 800,565" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polyline points="800,565 880,565" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<circle cx="800" cy="565" r="4" fill="#17324D" data-role="intentional-tree-junction"/>
-<polyline points="720,675 800,675" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polyline points="800,675 880,675" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<circle cx="800" cy="675" r="4" fill="#17324D" data-role="intentional-tree-junction"/>
-<polyline points="720,785 800,785" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<polyline points="800,785 880,785" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
-<circle cx="800" cy="785" r="4" fill="#17324D" data-role="intentional-tree-junction"/>
-</g>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="750" viewBox="0 0 1360 750">
+  <rect x="0" y="0" width="1360" height="750" fill="#FAFBFC"/>
+  <g id="RuntimeException">
+    <rect x="513" y="39" width="340" height="52" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="510" y="35" width="340" height="52" rx="6" ry="6" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.8"/>
+    <rect x="510" y="35" width="340" height="52" rx="6" ry="6" fill="#EEF3F8" stroke="#1B365D" stroke-width="1.8"/>
+    <text x="680.0" y="54" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="11.5" letter-spacing="0.4" fill="#475569">«java.lang»</text>
+    <text x="680.0" y="75" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">RuntimeException</text>
+  </g>
+  <g id="LibraryException">
+    <rect x="493" y="149" width="380" height="80" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="490" y="145" width="380" height="80" rx="6" ry="6" fill="#FFFFFF" stroke="#9E7B34" stroke-width="1.8"/>
+    <rect x="490" y="145" width="380" height="42" rx="6" ry="6" fill="#FBF7EE" stroke="#9E7B34" stroke-width="1.8"/>
+    <rect x="490.9" y="181" width="378.2" height="6" fill="#FBF7EE" stroke="none"/>
+    <line x1="490" y1="187" x2="870" y2="187" stroke="#9E7B34" stroke-width="1.5"/>
+    <text x="680.0" y="172" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">LibraryException</text>
+    <text x="506" y="207" font-family="'Courier New', Courier, 'DejaVu Sans Mono', monospace" font-size="12.2" fill="#0F172A">+ LibraryException(String)</text>
+  </g>
+  <line x1="680" y1="145" x2="680" y2="103" fill="none" stroke="#1B365D" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="680,89 671.32,103 688.68,103" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.8" stroke-linejoin="miter"/>
+  <line x1="680" y1="241" x2="680" y2="276" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="92.5" y1="276" x2="922.5" y2="276" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="680,227 671.32,241 688.68,241" fill="#FFFFFF" stroke="#9E7B34" stroke-width="1.8" stroke-linejoin="miter"/>
+  <line x1="92.5" y1="276" x2="92.5" y2="629" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="92.5" y1="329" x2="117.5" y2="329" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <g id="InvalidInputException">
+    <rect x="120.5" y="312" width="320" height="42" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="117.5" y="308" width="320" height="42" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="117.5" y="308" width="320" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <text x="277.5" y="335" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">InvalidInputException</text>
+  </g>
+  <line x1="92.5" y1="429" x2="117.5" y2="429" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <g id="DuplicateIdException">
+    <rect x="120.5" y="412" width="320" height="42" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="117.5" y="408" width="320" height="42" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="117.5" y="408" width="320" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <text x="277.5" y="435" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">DuplicateIdException</text>
+  </g>
+  <line x1="92.5" y1="529" x2="117.5" y2="529" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <g id="RecordNotFoundException">
+    <rect x="120.5" y="512" width="320" height="42" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="117.5" y="508" width="320" height="42" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="117.5" y="508" width="320" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <text x="277.5" y="535" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">RecordNotFoundException</text>
+  </g>
+  <line x1="92.5" y1="629" x2="117.5" y2="629" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <g id="ItemUnavailableException">
+    <rect x="120.5" y="612" width="320" height="42" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="117.5" y="608" width="320" height="42" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="117.5" y="608" width="320" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <text x="277.5" y="635" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">ItemUnavailableException</text>
+  </g>
+  <line x1="507.5" y1="276" x2="507.5" y2="629" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="507.5" y1="329" x2="532.5" y2="329" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <g id="LoanLimitExceededException">
+    <rect x="535.5" y="312" width="320" height="42" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="532.5" y="308" width="320" height="42" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="532.5" y="308" width="320" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <text x="692.5" y="335" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">LoanLimitExceededException</text>
+  </g>
+  <line x1="507.5" y1="429" x2="532.5" y2="429" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <g id="LoanNotFoundException">
+    <rect x="535.5" y="412" width="320" height="42" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="532.5" y="408" width="320" height="42" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="532.5" y="408" width="320" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <text x="692.5" y="435" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">LoanNotFoundException</text>
+  </g>
+  <line x1="507.5" y1="529" x2="532.5" y2="529" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <g id="InvalidReturnException">
+    <rect x="535.5" y="512" width="320" height="42" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="532.5" y="508" width="320" height="42" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="532.5" y="508" width="320" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <text x="692.5" y="535" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">InvalidReturnException</text>
+  </g>
+  <line x1="507.5" y1="629" x2="532.5" y2="629" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <g id="AlreadyReturnedException">
+    <rect x="535.5" y="612" width="320" height="42" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="532.5" y="608" width="320" height="42" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="532.5" y="608" width="320" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <text x="692.5" y="635" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">AlreadyReturnedException</text>
+  </g>
+  <line x1="922.5" y1="276" x2="922.5" y2="529" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="922.5" y1="329" x2="947.5" y2="329" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <g id="InvalidFineStateException">
+    <rect x="950.5" y="312" width="320" height="42" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="947.5" y="308" width="320" height="42" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="947.5" y="308" width="320" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <text x="1107.5" y="335" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">InvalidFineStateException</text>
+  </g>
+  <line x1="922.5" y1="429" x2="947.5" y2="429" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <g id="InvalidPaymentException">
+    <rect x="950.5" y="412" width="320" height="42" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="947.5" y="408" width="320" height="42" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="947.5" y="408" width="320" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <text x="1107.5" y="435" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">InvalidPaymentException</text>
+  </g>
+  <line x1="922.5" y1="529" x2="947.5" y2="529" fill="none" stroke="#9E7B34" stroke-width="1.8" stroke-linecap="round"/>
+  <g id="OverpaymentException">
+    <rect x="950.5" y="512" width="320" height="42" rx="6" ry="6" fill="#E2E8F0" opacity="0.75"/>
+    <rect x="947.5" y="508" width="320" height="42" rx="6" ry="6" fill="#FFFFFF" stroke="#335C67" stroke-width="1.8"/>
+    <rect x="947.5" y="508" width="320" height="42" rx="6" ry="6" fill="#EDF4F5" stroke="#335C67" stroke-width="1.8"/>
+    <text x="1107.5" y="535" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#10233F">OverpaymentException</text>
+  </g>
+  <text x="680" y="722" text-anchor="middle" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">All 11 concrete final exception classes directly extend LibraryException (unchecked RuntimeException hierarchy).</text>
 </svg>
