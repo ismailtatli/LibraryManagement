@@ -1,34 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="540" viewBox="0 0 1400 540">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="610" viewBox="0 0 1600 610" role="img" aria-labelledby="title desc">
+<title id="title">item-hierarchy</title>
+<desc id="desc">Source-derived UML, selected members; 6.7-inch print width. Open association arrowheads differ from hollow generalization triangles.</desc>
+<metadata>{"nodes": ["LibraryItem", "Book", "Dvd", "Magazine"], "relations": [["Book", "LibraryItem", "generalization"], ["Dvd", "LibraryItem", "generalization"], ["Magazine", "LibraryItem", "generalization"]], "geometryChecks": "no class/connector/text intersections; no collinear overlaps; only declared tree junctions", "minimumFontPointsAt6_7Inches": 9.65}</metadata>
 <rect width="100%" height="100%" fill="white"/>
-<rect x="450" y="20" width="500" height="205" fill="white" stroke="#17324D" stroke-width="2"/>
-<rect x="450" y="20" width="500" height="83" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
-<polyline points="450,103 950,103" fill="none" stroke="#B39456" stroke-width="2"/>
-<text x="643.8" y="48.9" font-family="Arial,sans-serif" font-size="24" font-weight="normal" fill="#526779">«abstract»</text>
-<text x="621.2" y="84.1" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#243746">LibraryItem</text>
-<text x="465.0" y="138.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">- id: String {final}</text>
-<text x="465.0" y="173.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">- title: String {final}</text>
-<text x="465.0" y="208.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ getLoanPeriodDays(): int</text>
-<rect x="20" y="315" width="420" height="155" fill="white" stroke="#17324D" stroke-width="2"/>
-<rect x="20" y="315" width="420" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
-<polyline points="20,369 440,369" fill="none" stroke="#B39456" stroke-width="2"/>
-<text x="194.0" y="349.1" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#243746">Book</text>
-<text x="35.0" y="404.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ getLoanPeriodDays(): int</text>
-<text x="35.0" y="439.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">{project-defined value: 14 days}</text>
-<polyline points="230,315 230,275 700,275 700,225" fill="none" stroke="#17324D" stroke-width="2"/>
-<rect x="490" y="315" width="420" height="155" fill="white" stroke="#17324D" stroke-width="2"/>
-<rect x="490" y="315" width="420" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
-<polyline points="490,369 910,369" fill="none" stroke="#B39456" stroke-width="2"/>
-<text x="672.8" y="349.1" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#243746">Dvd</text>
-<text x="505.0" y="404.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ getLoanPeriodDays(): int</text>
-<text x="505.0" y="439.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">{project-defined value: 7 days}</text>
-<polyline points="700,315 700,275 700,275 700,225" fill="none" stroke="#17324D" stroke-width="2"/>
-<rect x="960" y="315" width="420" height="155" fill="white" stroke="#17324D" stroke-width="2"/>
-<rect x="960" y="315" width="420" height="54" fill="#F3F5F7" stroke="#17324D" stroke-width="2"/>
-<polyline points="960,369 1380,369" fill="none" stroke="#B39456" stroke-width="2"/>
-<text x="1105.2" y="349.1" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#243746">Magazine</text>
-<text x="975.0" y="404.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">+ getLoanPeriodDays(): int</text>
-<text x="975.0" y="439.6" font-family="Arial,sans-serif" font-size="26" font-weight="normal" fill="#243746">{project-defined value: 3 days}</text>
-<polyline points="1170,315 1170,275 700,275 700,225" fill="none" stroke="#17324D" stroke-width="2"/>
-<polygon points="700,225 687,249 713,249" fill="white" stroke="#17324D" stroke-width="2"/>
-<text x="199.5" y="525.8" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#526779">Solid hollow triangle: class inheritance. Concrete classes are final; identity getters omitted.</text>
+<g id="LibraryItem" data-class="LibraryItem"><rect x="480" y="20" width="640" height="250" fill="white" stroke="#17324D" stroke-width="3"/><rect x="480" y="20" width="640" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
+<text x="699.25" y="69" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-style="italic">LibraryItem</text>
+<text x="500.00" y="135" font-family="Arial,sans-serif" font-size="32" fill="#243440">- id: String {final}</text>
+<text x="500.00" y="175" font-family="Arial,sans-serif" font-size="32" fill="#243440">- title: String {final}</text>
+<polyline points="480,195 1120,195" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
+<text x="500.00" y="239" font-family="Arial,sans-serif" font-size="32" fill="#243440" font-style="italic">+ getLoanPeriodDays(): int</text>
+</g>
+<g id="Book" data-class="Book"><rect x="30" y="430" width="460" height="150" fill="white" stroke="#17324D" stroke-width="3"/><rect x="30" y="430" width="460" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
+<text x="209.75" y="479" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">Book</text>
+<text x="50.00" y="545" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ getLoanPeriodDays(): int</text>
+</g>
+<g id="Dvd" data-class="Dvd"><rect x="570" y="430" width="460" height="150" fill="white" stroke="#17324D" stroke-width="3"/><rect x="570" y="430" width="460" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
+<text x="762.00" y="479" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">Dvd</text>
+<text x="590.00" y="545" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ getLoanPeriodDays(): int</text>
+</g>
+<g id="Magazine" data-class="Magazine"><rect x="1110" y="430" width="460" height="150" fill="white" stroke="#17324D" stroke-width="3"/><rect x="1110" y="430" width="460" height="70" fill="#F4F6F8" stroke="#17324D" stroke-width="3"/>
+<text x="1249.50" y="479" font-family="Arial,sans-serif" font-size="40" fill="#243440" font-weight="bold">Magazine</text>
+<text x="1130.00" y="545" font-family="Arial,sans-serif" font-size="32" fill="#243440">+ getLoanPeriodDays(): int</text>
+</g>
+<g data-source="Book" data-target="LibraryItem" data-kind="generalization">
+<polyline points="260,430 260,345 620,345 620,300" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="620,270 602,300 638,300" fill="white" stroke="#17324D" stroke-width="3"/>
+</g>
+<g data-source="Dvd" data-target="LibraryItem" data-kind="generalization">
+<polyline points="800,430 800,300" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="800,270 782,300 818,300" fill="white" stroke="#17324D" stroke-width="3"/>
+</g>
+<g data-source="Magazine" data-target="LibraryItem" data-kind="generalization">
+<polyline points="1340,430 1340,345 980,345 980,300" fill="none" stroke="#17324D" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="980,270 962,300 998,300" fill="white" stroke="#17324D" stroke-width="3"/>
+</g>
 </svg>

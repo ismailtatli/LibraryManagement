@@ -1,19 +1,40 @@
-Academic report refinement — verification
+Final UML correction — verification
 Result: PASS
-Document: docs/LibraryManagement_Final_Report.docx
-Renderer: LibreOffice 26.8.3.1, --headless --convert-to pdf, temporary isolated profile.
-Visual inspection: all 8 rendered A4 pages reviewed; final centered cover, figures, captions, tables, spacing and page numbering verified. No clipping or overlapping labels found.
-Rendering inspection: native macOS PDFKit rendered PDF pages to temporary PNGs, without GUI automation.
-Page count: 8 including cover; cover has no running header/footer; numbered body pages 2–8 of 8.
-DOCX: ZIP integrity and every XML/relationship part parse; 5 embedded PNGs (logo plus four UML diagrams); all image relationships resolve internally.
-Required areas: Design Overview, Patterns, Exceptions, SOLID, Testing — present.
-Academic identity: university, course, student, instructor and December 2026 submission verified against supplied request.
-Logo: supplied docs/assets/arel.png preserved byte-for-byte; aspect ratio retained.
-UML: four editable SVG files; inheritance, Strategy realization and exception hierarchy checked against the 22 top-level source types plus private Library.FineAccount.
-Java/tests: all 31 source/test files match previously committed SHA-256 inputs; src, pom.xml, README.md and .gitignore unchanged.
-Java 17 mvn clean test: BUILD SUCCESS; 124 tests, zero failures/errors/skips; see day9-test-results.txt.
-Scope: documentation, supplied logo and UML assets only; no project dependency, business-rule or Git-history changes.
-No AppleScript, System Events or GUI automation used.
-Staging policy: explicit intended documentation/asset paths only; no temporary generator, PDF preview or Word owner-lock file.
-Remaining gap: no verified student number available; omitted. No code-coverage percentage is asserted because no instrumented coverage report exists.
-DOCX SHA-256: 084c63e3f307cf4e1bb238f289d07fe25e192b1847b1c1d707a58bdedd16c4b0
+Baseline repository revision: 7f7d478fd435ecdffa75aabcca3ce1bdbb0c5283
+Scope: four SVG diagrams, their DOCX embeddings/captions and refreshed evidence only.
+Java: all 31 source/test hashes match the baseline; no src, pom.xml, README.md, .gitignore, package, business-rule or dependency changes.
+Java 17 mvn clean test: BUILD SUCCESS; 124 tests; zero failures, errors or skips. See day9-test-results.txt.
+
+SOURCE AND RELATIONSHIP AUDIT
+- Book, Dvd and Magazine directly extend abstract LibraryItem.
+- StudentPolicy and FacultyPolicy realize PatronPolicy; Patron holds one non-null final policy reference.
+- Library holds item/patron maps and loan history; ordinary navigable collection associations point to those records. Only defensible referenced-end multiplicities are displayed.
+- Loan.item is one LibraryItem reference and patronId is a String; no Loan–Patron object association is drawn. Other object references are typed attributes where edges are omitted for clarity.
+- Private Library.FineAccount remains accurately described in report text; it is intentionally excluded from the simplified main diagram. No composition diamond or exclusive-ownership claim is made for externally supplied registry objects.
+- All eleven final exception subclasses directly extend LibraryException; LibraryException extends Java RuntimeException.
+- All 22 top-level source types appear across the four diagrams; Java RuntimeException is the only additional type.
+- Source field/method names, inheritance and implementation declarations checked; shared LibraryItem and Patron.policy details agree between figures.
+
+CONNECTOR AND TEXT GEOMETRY
+- Main: four class boxes, three separate stored-record association arrows; no helper/side note, mixed inheritance or extra dependency mesh.
+- Item hierarchy: each of three subclasses has an independent solid path and hollow triangle pointing to LibraryItem.
+- Strategy: one solid open association arrow to PatronPolicy; two independent dashed realization paths with separate hollow triangles. No shared realization segments or labels on paths.
+- Exceptions: symmetric two-column tree plus a centered final leaf. Each shared vertical stem is drawn once; dots explicitly mark branch junctions, not crossings or classes.
+- Automated geometry checks reject positive-length connector overlap, zero-length segments, unrelated crossings, connector paths through class interiors, text on connectors and text outside class bounds.
+- Only intentional exception-tree branch junctions are allowed to join connector paths.
+- Minimum diagram font at actual 6.7-inch DOCX placement: 9.65 pt (core/item/Strategy); 12.06 pt (exceptions).
+
+DOCX AND VISUAL VALIDATION
+- ZIP integrity and XML/relationship parsing: PASS; five embedded PNG images, all internal references resolved.
+- All four embedded diagram images match the corrected generated PNGs byte-for-byte; editable SVG sources parse and corresponding PNGs verify.
+- Only word/document.xml and the four diagram image parts differ inside DOCX. Original cover, supplied logo bytes/aspect ratio, styles, header/footer and other parts are retained.
+- Text changes restricted to four figure captions, the fresh test timestamp and baseline documentation reference; other paragraph text is unchanged.
+- Five required report areas retained: Design Overview, Patterns, Exceptions, SOLID, Testing.
+- Headless conversion: LibreOffice 26.8.3.1 with an isolated temporary profile, --headless --convert-to pdf. No GUI automation, AppleScript or System Events used.
+- Visual review: all eight A4 pages inspected from headless PDFKit page images, including full-size main, Strategy and exception figures. No clipped text, unrelated connector crossings, orphan headings or overflow found.
+- Page numbers verified: cover unnumbered; body Page 2 of 8 through Page 8 of 8.
+
+STAGING AND LIMITS
+- Stage only the DOCX, four SVGs and the two evidence files. Existing untracked Word owner-lock file and all temporary scripts, previews, caches and crash artifacts are excluded.
+- No known remaining UML/visual gaps. Existing project limitations (single-threaded in-memory use; no instrumented code-coverage percentage) remain stated in the report. Unverified student number remains omitted.
+DOCX SHA-256: e40485036a274d1070b4d9179e0b712f0b9145cd9669ab1ef8990ab8a4d69870

@@ -1,9 +1,9 @@
-LibraryManagement — Documentation refinement verification evidence
-Verified repository baseline: 2096c82e1bdcc7b1371dde12193762402da1202a
+LibraryManagement — UML correction verification evidence
+Verified repository baseline: 7f7d478fd435ecdffa75aabcca3ce1bdbb0c5283
 Java implementation revision: a410ac3e0f6027ef3aeb412c5f7cc3421aaba373
 Command: JAVA_HOME=/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home /opt/homebrew/bin/mvn -B clean test
 Verified result: BUILD SUCCESS; process exit code 0
-Build finished: 2026-12-08T02:05:05+03:00 (Europe/Istanbul)
+Build finished: 2026-12-08T02:27:58+03:00 (Europe/Istanbul)
 Runtime: Homebrew OpenJDK 17.0.21.1; Apache Maven 3.10.2; macOS aarch64
 JUnit Jupiter 5.11.4; Surefire 3.5.2; compiler release 17
 Counts below are extracted from the fresh Maven Surefire XML reports.
