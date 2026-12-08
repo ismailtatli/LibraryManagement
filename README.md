@@ -1,6 +1,16 @@
-# Library Management
+# Library Management System
 
-Advanced OOP project using Java 17, Maven, and JUnit 5. Day 8 audits logic and SOLID.
+Individual final project for **Advanced Object Oriented Programming** at Istanbul Arel University. The project implements an in-memory library domain in **Java 17** with **Maven** and **JUnit 5**. It has no `main` method, command-line menu, or user interface by design: JUnit tests exercise the domain classes.
+
+## Final submission and GitHub
+
+- **Final academic report:** [`docs/LibraryManagement_Final_Report.docx`](docs/LibraryManagement_Final_Report.docx)
+- **UML source diagrams:** [`docs/uml/`](docs/uml/)
+- **GitHub repository:** https://github.com/ismailtatli/LibraryManagement
+- **Commit history:** https://github.com/ismailtatli/LibraryManagement/commits/main/
+- **Final acceptance test log:** [`docs/evidence/final-release-test-results.txt`](docs/evidence/final-release-test-results.txt)
+
+The recorded final test run on **9 December 2026** reports **124 tests passed, 0 failures, 0 errors and 0 skipped**. This is test evidence, not a measured code-coverage percentage. For reproduction, run the command below on JDK 17.
 
 ## Requirements
 
@@ -150,10 +160,9 @@ These custom exceptions extend `LibraryException`.
 Accounts and payment totals remain private. Failed assessments, payments, and
 returns preserve balances, loan history, availability, and borrowing capacity.
 
-## Day 8 audit
+## Final domain audit and limitations
 
-The audit covers the Day 1–7 requirements recorded here; no separate assignment
-rubric is included in this repository.
+The final review checks the assignment's Library Management domain rules and the regressions identified during development. The academic report explains the required Design Overview, Patterns, Exceptions, SOLID and Testing sections.
 
 | Area | Result and evidence |
 | --- | --- |
@@ -170,5 +179,4 @@ rejected reductions of assessed debt, invalid fine dates after return and zero
 rates. Existing tests and public signatures remain unchanged.
 
 Scope limitation: Library is an in-memory, single-threaded domain coordinator;
-concurrent access is not supported or tested. Full assignment compliance still
-requires comparison with the original rubric if it contains additional rules.
+concurrent access is not supported or tested. This implementation covers the supplied Library Management brief; the accompanying report explains the decisions and test limitations.
